@@ -2,10 +2,10 @@
 
 Public list prices of AI creative tools, read on each vendor's own pricing page on the date shown. Promotional prices excluded.
 
-- Tools: 62
-- Priced plan rows: 258
-- Checked on: 2026-12-05
-- Dataset generated on: 2026-12-05
+- Tools: 64
+- Priced plan rows: 268
+- Checked on: 2026-12-09
+- Dataset generated on: 2026-12-09
 - Source: https://twistavo.com/ai-tool-pricing (one page per tool)
 - Method: https://twistavo.com/how-we-check-prices
 - Licence: CC BY 4.0 (see `LICENSE`)
@@ -66,6 +66,17 @@ Rule for `entry_*`: a one-time purchase above 0 comes first (the cheapest, in th
 
 ## Changes
 
+### 2026-12-09
+
+Files regenerated from the current records of twistavo.com/ai-tool-pricing. Each row keeps its own `checked_on` date.
+
+- Tools: 62 become 64. 2 tools are new (Adobe Firefly, Podcastle). None removed.
+- Priced plan rows: 258 become 268. 11 rows are new (the two new tools); 1 row is gone: Riverside "Free", the vendor page no longer lists a free plan.
+- 180 rows carry a newer `checked_on` date (45 tools re-read since 2026-12-05).
+- 23 rows changed price or billing text, at 7 tools (Erase.bg, Mage.Space, PixAI, Pixelbin, Polycam, Renderforest, Upscale.media). Renderforest is now read in EUR (€14 to €199 a month) instead of USD; the others moved by a few cents or a promotion note.
+- Prices and dates of the tools already listed follow their records; the record, not this file, is the reference.
+- No column added or reordered.
+
 ### 2026-12-05
 
 Files regenerated from the current records of twistavo.com/ai-tool-pricing. Each row keeps its own `checked_on` date.
@@ -96,6 +107,7 @@ Creative Commons Attribution 4.0 International (CC BY 4.0). You may copy, share 
 
 ## Tools
 
+- [Adobe Firefly](https://twistavo.com/ai-tool-pricing/adobe-firefly) (image)
 - [AIVA](https://twistavo.com/ai-tool-pricing/aiva) (music)
 - [Akool](https://twistavo.com/ai-tool-pricing/akool) (avatar)
 - [Animaker](https://twistavo.com/ai-tool-pricing/animaker) (video)
@@ -137,6 +149,7 @@ Creative Commons Attribution 4.0 International (CC BY 4.0). You may copy, share 
 - [Pixelcut](https://twistavo.com/ai-tool-pricing/pixelcut) (bgremoval)
 - [Pixlr](https://twistavo.com/ai-tool-pricing/pixlr) (image)
 - [Playground AI](https://twistavo.com/ai-tool-pricing/playground) (image)
+- [Podcastle](https://twistavo.com/ai-tool-pricing/podcastle) (editing)
 - [Polycam](https://twistavo.com/ai-tool-pricing/polycam) (3d)
 - [Powtoon](https://twistavo.com/ai-tool-pricing/powtoon) (video)
 - [Rask AI](https://twistavo.com/ai-tool-pricing/rask-ai) (dubbing)
