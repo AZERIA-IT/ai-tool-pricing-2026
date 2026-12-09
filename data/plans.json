@@ -1,5 +1,61 @@
 [
   {
+    "tool": "Adobe Firefly",
+    "tool_slug": "adobe-firefly",
+    "category": "image",
+    "plan": "Standard",
+    "price": "$9.99",
+    "period": "per month",
+    "alt_price": null,
+    "region_short": "US, USD",
+    "checked_on": "2026-12-07",
+    "source_url": "https://www.adobe.com/products/firefly/plans.html",
+    "page_url": "https://twistavo.com/ai-tool-pricing/adobe-firefly",
+    "kind": null
+  },
+  {
+    "tool": "Adobe Firefly",
+    "tool_slug": "adobe-firefly",
+    "category": "image",
+    "plan": "Pro",
+    "price": "$19.99",
+    "period": "per month",
+    "alt_price": null,
+    "region_short": "US, USD",
+    "checked_on": "2026-12-07",
+    "source_url": "https://www.adobe.com/products/firefly/plans.html",
+    "page_url": "https://twistavo.com/ai-tool-pricing/adobe-firefly",
+    "kind": null
+  },
+  {
+    "tool": "Adobe Firefly",
+    "tool_slug": "adobe-firefly",
+    "category": "image",
+    "plan": "Pro Plus",
+    "price": "$49.99",
+    "period": "per month",
+    "alt_price": null,
+    "region_short": "US, USD",
+    "checked_on": "2026-12-07",
+    "source_url": "https://www.adobe.com/products/firefly/plans.html",
+    "page_url": "https://twistavo.com/ai-tool-pricing/adobe-firefly",
+    "kind": null
+  },
+  {
+    "tool": "Adobe Firefly",
+    "tool_slug": "adobe-firefly",
+    "category": "image",
+    "plan": "Premium",
+    "price": "$199.99",
+    "period": "per month",
+    "alt_price": null,
+    "region_short": "US, USD",
+    "checked_on": "2026-12-07",
+    "source_url": "https://www.adobe.com/products/firefly/plans.html",
+    "page_url": "https://twistavo.com/ai-tool-pricing/adobe-firefly",
+    "kind": null
+  },
+  {
     "tool": "AIVA",
     "tool_slug": "aiva",
     "category": "music",
@@ -8,7 +64,7 @@
     "period": "per month + VAT, billed annually",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.aiva.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/aiva",
     "kind": null
@@ -22,7 +78,7 @@
     "period": "per month + VAT, billed annually",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.aiva.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/aiva",
     "kind": null
@@ -36,7 +92,7 @@
     "period": "free",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.akool.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/akool",
     "kind": null
@@ -50,7 +106,7 @@
     "period": "per seat per month, billed yearly as $144",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.akool.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/akool",
     "kind": null
@@ -64,7 +120,7 @@
     "period": "per seat per month, billed yearly as $252",
     "alt_price": "$30 a month on the monthly plan (per the workspace rules example)",
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.akool.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/akool",
     "kind": null
@@ -78,7 +134,7 @@
     "period": "per seat per month, billed yearly as $495.60",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.akool.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/akool",
     "kind": null
@@ -92,7 +148,7 @@
     "period": "per seat per month, billed yearly as $2091.60",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.akool.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/akool",
     "kind": null
@@ -106,7 +162,7 @@
     "period": "per month in the page's Annually view, where Starter reads $25 a month billed yearly; the Monthly view does not list Basic",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://app.animaker.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/animaker",
     "kind": null
@@ -120,7 +176,7 @@
     "period": "per year, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://app.animaker.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/animaker",
     "kind": null
@@ -134,7 +190,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://app.animaker.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/animaker",
     "kind": null
@@ -148,7 +204,7 @@
     "period": "per year, billed yearly ($43/mo)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://app.animaker.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/animaker",
     "kind": null
@@ -162,7 +218,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://app.animaker.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/animaker",
     "kind": null
@@ -176,7 +232,7 @@
     "period": "per year, billed yearly ($79/mo)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://app.animaker.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/animaker",
     "kind": null
@@ -190,7 +246,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://app.animaker.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/animaker",
     "kind": null
@@ -344,7 +400,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.cartesia.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/cartesia",
     "kind": null
@@ -358,7 +414,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.cartesia.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/cartesia",
     "kind": null
@@ -372,7 +428,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.cartesia.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/cartesia",
     "kind": null
@@ -386,7 +442,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://civitai.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/civitai",
     "kind": null
@@ -400,7 +456,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://civitai.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/civitai",
     "kind": null
@@ -414,7 +470,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://civitai.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/civitai",
     "kind": null
@@ -428,7 +484,7 @@
     "period": "per month",
     "alt_price": "$36 per year ($3 per month)",
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://cleanup.pictures/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/cleanup-pictures",
     "kind": null
@@ -442,7 +498,7 @@
     "period": "per month, billed monthly",
     "alt_price": "Yearly equivalent (Light, 180 credits / year): €2.90 per month, billed yearly €34.80 / year",
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://clippingmagic.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/clipping-magic",
     "kind": null
@@ -456,7 +512,7 @@
     "period": "per month, billed monthly",
     "alt_price": "Yearly equivalent (Standard, 1,200 credits / year): €5.82 per month, billed yearly €69.84 / year",
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://clippingmagic.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/clipping-magic",
     "kind": null
@@ -470,7 +526,7 @@
     "period": "per month, billed monthly",
     "alt_price": "Yearly equivalent (Pro, 6,000 credits / year): €14.99 per month, billed yearly €179.88 / year",
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://clippingmagic.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/clipping-magic",
     "kind": null
@@ -484,7 +540,7 @@
     "period": "per month, billed monthly",
     "alt_price": "Yearly equivalent (Pro-12k, 12,000 credits / year): €22.90 per month, billed yearly €274.80 / year",
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://clippingmagic.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/clipping-magic",
     "kind": null
@@ -498,7 +554,7 @@
     "period": "per month, billed monthly",
     "alt_price": "Yearly equivalent (Pro-24k, 24,000 credits / year): €33.32 per month, billed yearly €399.84 / year",
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://clippingmagic.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/clipping-magic",
     "kind": null
@@ -512,7 +568,7 @@
     "period": "per month, billed monthly",
     "alt_price": "Yearly equivalent (Pro-48k, 48,000 credits / year): €54.15 per month, billed yearly €649.80 / year",
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://clippingmagic.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/clipping-magic",
     "kind": null
@@ -526,7 +582,7 @@
     "period": "per month, on an annual plan",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.colossyan.com/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/colossyan",
     "kind": null
@@ -540,7 +596,7 @@
     "period": "per month, $540 billed once a year",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://creatomate.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/creatomate",
     "kind": null
@@ -554,7 +610,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://creatomate.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/creatomate",
     "kind": null
@@ -568,7 +624,7 @@
     "period": "per month, $1,290 billed once a year",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://creatomate.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/creatomate",
     "kind": null
@@ -582,7 +638,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://creatomate.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/creatomate",
     "kind": null
@@ -596,7 +652,7 @@
     "period": "per month, $3,290 billed once a year",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://creatomate.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/creatomate",
     "kind": null
@@ -610,7 +666,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://creatomate.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/creatomate",
     "kind": null
@@ -666,7 +722,7 @@
     "period": "one-time payment for one month, no auto-renewal",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.deepswap.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/deepswap",
     "kind": null
@@ -680,7 +736,7 @@
     "period": "one-time payment for twelve months, no auto-renewal",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.deepswap.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/deepswap",
     "kind": null
@@ -694,7 +750,7 @@
     "period": "per month, billed annually ($120 billed annually)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://deevid.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/deevid",
     "kind": null
@@ -708,7 +764,7 @@
     "period": "per month, billed annually ($300 billed annually)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://deevid.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/deevid",
     "kind": null
@@ -722,7 +778,7 @@
     "period": "per month, billed annually ($1,428 billed annually)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://deevid.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/deevid",
     "kind": null
@@ -732,11 +788,11 @@
     "tool_slug": "erase-bg",
     "category": "bgremoval",
     "plan": "10 Credits (one-time pack)",
-    "price": "€3.81",
-    "period": "billed once (€0.38 per credit)",
+    "price": "€3.85",
+    "period": "billed once (€0.39 per credit)",
     "alt_price": null,
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.erase.bg/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/erase-bg",
     "kind": "one-time"
@@ -746,11 +802,11 @@
     "tool_slug": "erase-bg",
     "category": "bgremoval",
     "plan": "100 Credits (one-time pack)",
-    "price": "€7.62",
+    "price": "€7.70",
     "period": "billed once (€0.08 per credit)",
     "alt_price": null,
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.erase.bg/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/erase-bg",
     "kind": "one-time"
@@ -760,11 +816,11 @@
     "tool_slug": "erase-bg",
     "category": "bgremoval",
     "plan": "1000 Credits (one-time pack)",
-    "price": "€15.23",
+    "price": "€15.40",
     "period": "billed once (€0.02 per credit)",
     "alt_price": null,
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.erase.bg/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/erase-bg",
     "kind": "one-time"
@@ -778,7 +834,7 @@
     "period": "per year, renews automatically",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://filmora.wondershare.com/shop/buy/buy-video-editor.html",
     "page_url": "https://twistavo.com/ai-tool-pricing/filmora",
     "kind": null
@@ -792,7 +848,7 @@
     "period": "one-time payment",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://filmora.wondershare.com/shop/buy/buy-video-editor.html",
     "page_url": "https://twistavo.com/ai-tool-pricing/filmora",
     "kind": "one-time"
@@ -807,7 +863,7 @@
     "alt_price": null,
     "region_short": "France, EUR",
     "checked_on": "2026-12-05",
-    "source_url": "https://www.freepik.com/pricing",
+    "source_url": "https://www.magnific.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/freepik",
     "kind": null
   },
@@ -821,7 +877,7 @@
     "alt_price": null,
     "region_short": "France, EUR",
     "checked_on": "2026-12-05",
-    "source_url": "https://www.freepik.com/pricing",
+    "source_url": "https://www.magnific.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/freepik",
     "kind": null
   },
@@ -835,7 +891,7 @@
     "alt_price": null,
     "region_short": "France, EUR",
     "checked_on": "2026-12-05",
-    "source_url": "https://www.freepik.com/pricing",
+    "source_url": "https://www.magnific.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/freepik",
     "kind": null
   },
@@ -848,7 +904,7 @@
     "period": "free, credits refill every month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-05",
     "source_url": "https://fuser.studio/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/fuser",
     "kind": null
@@ -862,7 +918,7 @@
     "period": "per month, billed annually",
     "alt_price": "$5 /mo shown struck through next to the annual price",
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-05",
     "source_url": "https://fuser.studio/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/fuser",
     "kind": null
@@ -876,7 +932,7 @@
     "period": "per month, billed annually",
     "alt_price": "$25 /mo shown struck through next to the annual price",
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-05",
     "source_url": "https://fuser.studio/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/fuser",
     "kind": null
@@ -890,7 +946,7 @@
     "period": "per month, billed annually",
     "alt_price": "$50 /mo shown struck through next to the annual price",
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-05",
     "source_url": "https://fuser.studio/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/fuser",
     "kind": null
@@ -904,7 +960,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-05",
     "source_url": "https://fuser.studio/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/fuser",
     "kind": null
@@ -1170,7 +1226,7 @@
     "period": "pay as you go: TTS-2 $25/1M chars, TTS-2 Flash $15/1M chars, STT 1 $0.15/hr",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-06",
     "source_url": "https://inworld.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/inworld",
     "kind": "usage"
@@ -1184,7 +1240,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-06",
     "source_url": "https://inworld.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/inworld",
     "kind": null
@@ -1198,7 +1254,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-06",
     "source_url": "https://inworld.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/inworld",
     "kind": null
@@ -1212,7 +1268,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-06",
     "source_url": "https://inworld.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/inworld",
     "kind": null
@@ -1226,7 +1282,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-06",
     "source_url": "https://inworld.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/inworld",
     "kind": null
@@ -1310,7 +1366,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.kits.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/kits-ai",
     "kind": null
@@ -1324,7 +1380,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.kits.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/kits-ai",
     "kind": null
@@ -1338,7 +1394,7 @@
     "period": "per year, billed yearly ($8/mo)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.kits.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/kits-ai",
     "kind": null
@@ -1352,7 +1408,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.kits.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/kits-ai",
     "kind": null
@@ -1366,7 +1422,7 @@
     "period": "per year, billed yearly ($16/mo)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.kits.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/kits-ai",
     "kind": null
@@ -1380,7 +1436,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.kits.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/kits-ai",
     "kind": null
@@ -1394,7 +1450,7 @@
     "period": "per year, billed yearly ($40/mo)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.kits.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/kits-ai",
     "kind": null
@@ -1408,7 +1464,7 @@
     "period": "per month, €81 billed annually",
     "alt_price": null,
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.lalal.ai/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/lalal-ai",
     "kind": null
@@ -1422,7 +1478,7 @@
     "period": "per month, €162 billed annually",
     "alt_price": null,
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.lalal.ai/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/lalal-ai",
     "kind": null
@@ -1436,7 +1492,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$144 billed yearly",
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://ltx.io/studio/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/ltx-studio",
     "kind": null
@@ -1450,7 +1506,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$336 billed yearly",
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://ltx.io/studio/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/ltx-studio",
     "kind": null
@@ -1464,7 +1520,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$1,200 billed yearly",
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://ltx.io/studio/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/ltx-studio",
     "kind": null
@@ -1478,7 +1534,7 @@
     "period": "forever",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-06",
     "source_url": "https://lumen5.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/lumen5",
     "kind": null
@@ -1492,7 +1548,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-06",
     "source_url": "https://lumen5.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/lumen5",
     "kind": null
@@ -1506,7 +1562,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-06",
     "source_url": "https://lumen5.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/lumen5",
     "kind": null
@@ -1520,7 +1576,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-06",
     "source_url": "https://lumen5.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/lumen5",
     "kind": null
@@ -1534,7 +1590,7 @@
     "period": "per month, billed monthly, charged in EUR (shown as ≈€10/month)",
     "alt_price": null,
     "region_short": "France, USD and EUR",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.mage.space/membership",
     "page_url": "https://twistavo.com/ai-tool-pricing/mage-space",
     "kind": null
@@ -1548,7 +1604,7 @@
     "period": "per month, billed monthly, charged in EUR (shown as ≈€29/month)",
     "alt_price": null,
     "region_short": "France, USD and EUR",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.mage.space/membership",
     "page_url": "https://twistavo.com/ai-tool-pricing/mage-space",
     "kind": null
@@ -1559,10 +1615,10 @@
     "category": "image",
     "plan": "Pro Plus",
     "price": "$60 USD",
-    "period": "per month, billed monthly, charged in EUR (shown as ≈€57/month)",
+    "period": "per month, billed monthly, charged in EUR (shown as ≈€58/month)",
     "alt_price": null,
     "region_short": "France, USD and EUR",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.mage.space/membership",
     "page_url": "https://twistavo.com/ai-tool-pricing/mage-space",
     "kind": null
@@ -1573,10 +1629,10 @@
     "category": "image",
     "plan": "Max",
     "price": "$200 USD",
-    "period": "per month, billed monthly, charged in EUR (shown as ≈€190/month)",
+    "period": "per month, billed monthly, charged in EUR (shown as ≈€192/month)",
     "alt_price": null,
     "region_short": "France, USD and EUR",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.mage.space/membership",
     "page_url": "https://twistavo.com/ai-tool-pricing/mage-space",
     "kind": null
@@ -1772,7 +1828,7 @@
     "period": "per month, month to month",
     "alt_price": "$38/mo billed yearly",
     "region_short": "France, USD",
-    "checked_on": "2026-11-26",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.munchstudio.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/munch",
     "kind": null
@@ -1786,7 +1842,7 @@
     "period": "per month, month to month",
     "alt_price": "$60/mo billed yearly",
     "region_short": "France, USD",
-    "checked_on": "2026-11-26",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.munchstudio.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/munch",
     "kind": null
@@ -1800,7 +1856,7 @@
     "period": "per month, month to month",
     "alt_price": "$118/mo billed yearly",
     "region_short": "France, USD",
-    "checked_on": "2026-11-26",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.munchstudio.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/munch",
     "kind": null
@@ -1814,7 +1870,7 @@
     "period": "per month, month to month",
     "alt_price": "$318/mo billed yearly",
     "region_short": "France, USD",
-    "checked_on": "2026-11-26",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.munchstudio.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/munch",
     "kind": null
@@ -1912,7 +1968,7 @@
     "period": "per month, free forever",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.opus.pro/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/opus-clip",
     "kind": null
@@ -1926,7 +1982,7 @@
     "period": "per month, billed monthly (monthly only)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.opus.pro/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/opus-clip",
     "kind": null
@@ -1940,7 +1996,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$14.5 per month, $174 billed annually (3600 credits over 12 months)",
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.opus.pro/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/opus-clip",
     "kind": null
@@ -2038,7 +2094,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.photoroom.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/photoroom",
     "kind": null
@@ -2052,7 +2108,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.photoroom.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/photoroom",
     "kind": null
@@ -2066,7 +2122,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.photoroom.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/photoroom",
     "kind": null
@@ -2076,11 +2132,11 @@
     "tool_slug": "pixai",
     "category": "image",
     "plan": "Starter",
-    "price": "€7.29",
-    "period": "per month, charged annually (€86.99 per year, billed as USD$95.88)",
+    "price": "€7.39",
+    "period": "per month, charged annually (€87.99 per year, billed as USD$95.88)",
     "alt_price": null,
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://pixai.art/membership/plans",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixai",
     "kind": null
@@ -2090,11 +2146,11 @@
     "tool_slug": "pixai",
     "category": "image",
     "plan": "Plus",
-    "price": "€20.89",
-    "period": "per month, charged annually (€250.99 per year, billed as USD$275.88)",
+    "price": "€20.99",
+    "period": "per month, charged annually (€254.99 per year, billed as USD$275.88)",
     "alt_price": null,
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://pixai.art/membership/plans",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixai",
     "kind": null
@@ -2104,11 +2160,11 @@
     "tool_slug": "pixai",
     "category": "image",
     "plan": "Premium",
-    "price": "€31.99",
-    "period": "per month, charged annually (€393.99 per year, billed as USD$431.88)",
+    "price": "€32.99",
+    "period": "per month, charged annually (€398.99 per year, billed as USD$431.88)",
     "alt_price": null,
     "region_short": "France, EUR and USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://pixai.art/membership/plans",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixai",
     "kind": null
@@ -2118,11 +2174,11 @@
     "tool_slug": "pixelbin",
     "category": "upscaling",
     "plan": "Creator plan",
-    "price": "€13.85",
+    "price": "€13.81",
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-09",
     "source_url": "https://www.pixelbin.io/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixelbin",
     "kind": null
@@ -2132,11 +2188,11 @@
     "tool_slug": "pixelbin",
     "category": "upscaling",
     "plan": "Lite plan",
-    "price": "€27.71",
+    "price": "€27.62",
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-09",
     "source_url": "https://www.pixelbin.io/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixelbin",
     "kind": null
@@ -2146,11 +2202,11 @@
     "tool_slug": "pixelbin",
     "category": "upscaling",
     "plan": "Pro plan",
-    "price": "€55.41",
+    "price": "€55.23",
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-09",
     "source_url": "https://www.pixelbin.io/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixelbin",
     "kind": null
@@ -2164,7 +2220,7 @@
     "period": "per year, billed yearly",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-09",
     "source_url": "https://www.pixelbin.io/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixelbin",
     "kind": null
@@ -2178,7 +2234,7 @@
     "period": "per year, billed yearly",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-09",
     "source_url": "https://www.pixelbin.io/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixelbin",
     "kind": null
@@ -2192,7 +2248,7 @@
     "period": "per year, billed yearly",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-09",
     "source_url": "https://www.pixelbin.io/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixelbin",
     "kind": null
@@ -2206,7 +2262,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.pixelcut.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixelcut",
     "kind": null
@@ -2220,7 +2276,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.pixelcut.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixelcut",
     "kind": null
@@ -2234,7 +2290,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.pixelcut.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixelcut",
     "kind": null
@@ -2248,7 +2304,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.pixelcut.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixelcut",
     "kind": null
@@ -2262,7 +2318,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.pixelcut.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixelcut",
     "kind": null
@@ -2276,7 +2332,7 @@
     "period": "per month, billed monthly",
     "alt_price": "€1.99 per month on yearly billing",
     "region_short": "France, EUR",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://pixlr.com/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixlr",
     "kind": null
@@ -2290,7 +2346,7 @@
     "period": "per month, billed monthly",
     "alt_price": "€7.99 per month on yearly billing",
     "region_short": "France, EUR",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://pixlr.com/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixlr",
     "kind": null
@@ -2304,7 +2360,7 @@
     "period": "per month, billed monthly",
     "alt_price": "From €19.99 per month on yearly billing; Ultra MAX €49.99 monthly or €39.99",
     "region_short": "France, EUR",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://pixlr.com/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/pixlr",
     "kind": null
@@ -2338,6 +2394,104 @@
     "kind": null
   },
   {
+    "tool": "Podcastle",
+    "tool_slug": "podcastle",
+    "category": "editing",
+    "plan": "Free",
+    "price": "$0.00",
+    "period": "per month",
+    "alt_price": null,
+    "region_short": "USD as served",
+    "checked_on": "2026-12-07",
+    "source_url": "https://async.com/pricing",
+    "page_url": "https://twistavo.com/ai-tool-pricing/podcastle",
+    "kind": null
+  },
+  {
+    "tool": "Podcastle",
+    "tool_slug": "podcastle",
+    "category": "editing",
+    "plan": "Essentials",
+    "price": "$11.99",
+    "period": "per month, billed yearly (Yearly view)",
+    "alt_price": null,
+    "region_short": "USD as served",
+    "checked_on": "2026-12-07",
+    "source_url": "https://async.com/pricing",
+    "page_url": "https://twistavo.com/ai-tool-pricing/podcastle",
+    "kind": null
+  },
+  {
+    "tool": "Podcastle",
+    "tool_slug": "podcastle",
+    "category": "editing",
+    "plan": "Essentials (billed monthly)",
+    "price": "$19.99",
+    "period": "per month, billed monthly (Monthly view)",
+    "alt_price": null,
+    "region_short": "USD as served",
+    "checked_on": "2026-12-07",
+    "source_url": "https://async.com/pricing",
+    "page_url": "https://twistavo.com/ai-tool-pricing/podcastle",
+    "kind": null
+  },
+  {
+    "tool": "Podcastle",
+    "tool_slug": "podcastle",
+    "category": "editing",
+    "plan": "Pro",
+    "price": "$23.99",
+    "period": "per month, billed yearly (Yearly view)",
+    "alt_price": null,
+    "region_short": "USD as served",
+    "checked_on": "2026-12-07",
+    "source_url": "https://async.com/pricing",
+    "page_url": "https://twistavo.com/ai-tool-pricing/podcastle",
+    "kind": null
+  },
+  {
+    "tool": "Podcastle",
+    "tool_slug": "podcastle",
+    "category": "editing",
+    "plan": "Pro (billed monthly)",
+    "price": "$39.99",
+    "period": "per month, billed monthly (Monthly view)",
+    "alt_price": null,
+    "region_short": "USD as served",
+    "checked_on": "2026-12-07",
+    "source_url": "https://async.com/pricing",
+    "page_url": "https://twistavo.com/ai-tool-pricing/podcastle",
+    "kind": null
+  },
+  {
+    "tool": "Podcastle",
+    "tool_slug": "podcastle",
+    "category": "editing",
+    "plan": "Teams",
+    "price": "$49.99",
+    "period": "per month, billed yearly (Yearly view; the Monthly view prices Teams per creator, the saved Yearly text does not repeat it)",
+    "alt_price": null,
+    "region_short": "USD as served",
+    "checked_on": "2026-12-07",
+    "source_url": "https://async.com/pricing",
+    "page_url": "https://twistavo.com/ai-tool-pricing/podcastle",
+    "kind": null
+  },
+  {
+    "tool": "Podcastle",
+    "tool_slug": "podcastle",
+    "category": "editing",
+    "plan": "Teams (billed monthly)",
+    "price": "$84.99",
+    "period": "per month per creator, billed monthly (Monthly view)",
+    "alt_price": null,
+    "region_short": "USD as served",
+    "checked_on": "2026-12-07",
+    "source_url": "https://async.com/pricing",
+    "page_url": "https://twistavo.com/ai-tool-pricing/podcastle",
+    "kind": null
+  },
+  {
     "tool": "Polycam",
     "tool_slug": "polycam",
     "category": "3d",
@@ -2346,7 +2500,7 @@
     "period": "Free for everyone",
     "alt_price": null,
     "region_short": "USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://poly.cam/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/polycam",
     "kind": null
@@ -2360,7 +2514,7 @@
     "period": "per year, billed yearly ($12.50 / month)",
     "alt_price": "$30 per month billed monthly",
     "region_short": "USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://poly.cam/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/polycam",
     "kind": null
@@ -2371,10 +2525,10 @@
     "category": "3d",
     "plan": "Business",
     "price": "$400",
-    "period": "per year per user, billed yearly (regular price; a Black Friday discount was shown)",
+    "period": "per year per user, billed yearly (regular price; a Winter Sale discount was shown)",
     "alt_price": null,
     "region_short": "USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://poly.cam/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/polycam",
     "kind": null
@@ -2388,7 +2542,7 @@
     "period": "per year per user, billed yearly, 3 users minimum",
     "alt_price": null,
     "region_short": "USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://poly.cam/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/polycam",
     "kind": null
@@ -2402,7 +2556,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.powtoon.com/premium/",
     "page_url": "https://twistavo.com/ai-tool-pricing/powtoon",
     "kind": null
@@ -2416,7 +2570,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.powtoon.com/premium/",
     "page_url": "https://twistavo.com/ai-tool-pricing/powtoon",
     "kind": null
@@ -2430,7 +2584,7 @@
     "period": "per month, billed yearly (regular price, not the Black Friday price the page showed)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.powtoon.com/premium/",
     "page_url": "https://twistavo.com/ai-tool-pricing/powtoon",
     "kind": null
@@ -2444,7 +2598,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.rask.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/rask-ai",
     "kind": null
@@ -2458,7 +2612,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.rask.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/rask-ai",
     "kind": null
@@ -2472,7 +2626,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.rask.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/rask-ai",
     "kind": null
@@ -2542,7 +2696,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://removal.ai/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/removal-ai",
     "kind": null
@@ -2556,7 +2710,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://removal.ai/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/removal-ai",
     "kind": null
@@ -2570,7 +2724,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://removal.ai/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/removal-ai",
     "kind": null
@@ -2584,7 +2738,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://removal.ai/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/removal-ai",
     "kind": null
@@ -2598,7 +2752,7 @@
     "period": "one-time payment, credits usable within 3 years",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://removal.ai/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/removal-ai",
     "kind": "one-time"
@@ -2612,7 +2766,7 @@
     "period": "one-time payment, credits usable within 3 years",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://removal.ai/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/removal-ai",
     "kind": "one-time"
@@ -2626,7 +2780,7 @@
     "period": "one-time payment, credits usable within 3 years",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://removal.ai/pricing/",
     "page_url": "https://twistavo.com/ai-tool-pricing/removal-ai",
     "kind": "one-time"
@@ -2636,12 +2790,12 @@
     "tool_slug": "renderforest",
     "category": "video",
     "plan": "Lite",
-    "price": "$15",
+    "price": "€14",
     "period": "per month, billed monthly",
-    "alt_price": "$108 per year, billed annually",
-    "region_short": "France, USD",
-    "checked_on": "2026-11-22",
-    "source_url": "https://www.renderforest.com/pricing",
+    "alt_price": "€8 per month, €96 billed annually",
+    "region_short": "France, EUR",
+    "checked_on": "2026-12-06",
+    "source_url": "https://www.renderforest.com/subscription",
     "page_url": "https://twistavo.com/ai-tool-pricing/renderforest",
     "kind": null
   },
@@ -2650,12 +2804,12 @@
     "tool_slug": "renderforest",
     "category": "video",
     "plan": "Pro",
-    "price": "$39",
+    "price": "€34",
     "period": "per month, billed monthly",
-    "alt_price": "$228 per year, billed annually",
-    "region_short": "France, USD",
-    "checked_on": "2026-11-22",
-    "source_url": "https://www.renderforest.com/pricing",
+    "alt_price": "€204 a year, billed annually (after the first year)",
+    "region_short": "France, EUR",
+    "checked_on": "2026-12-06",
+    "source_url": "https://www.renderforest.com/subscription",
     "page_url": "https://twistavo.com/ai-tool-pricing/renderforest",
     "kind": null
   },
@@ -2664,12 +2818,12 @@
     "tool_slug": "renderforest",
     "category": "video",
     "plan": "Business",
-    "price": "$59",
+    "price": "€49",
     "period": "per month, billed monthly",
-    "alt_price": "$468 per year, billed annually",
-    "region_short": "France, USD",
-    "checked_on": "2026-11-22",
-    "source_url": "https://www.renderforest.com/pricing",
+    "alt_price": "€468 a year, billed annually (after the first year)",
+    "region_short": "France, EUR",
+    "checked_on": "2026-12-06",
+    "source_url": "https://www.renderforest.com/subscription",
     "page_url": "https://twistavo.com/ai-tool-pricing/renderforest",
     "kind": null
   },
@@ -2678,12 +2832,12 @@
     "tool_slug": "renderforest",
     "category": "video",
     "plan": "Business Plus",
-    "price": "$119",
+    "price": "€99",
     "period": "per month, billed monthly",
-    "alt_price": "$936 per year, billed annually",
-    "region_short": "France, USD",
-    "checked_on": "2026-11-22",
-    "source_url": "https://www.renderforest.com/pricing",
+    "alt_price": "€79 per month, €948 billed annually",
+    "region_short": "France, EUR",
+    "checked_on": "2026-12-06",
+    "source_url": "https://www.renderforest.com/subscription",
     "page_url": "https://twistavo.com/ai-tool-pricing/renderforest",
     "kind": null
   },
@@ -2692,12 +2846,12 @@
     "tool_slug": "renderforest",
     "category": "video",
     "plan": "Enterprise",
-    "price": "$238",
+    "price": "€199",
     "period": "per month, billed monthly",
-    "alt_price": "$1788 per year, billed annually",
-    "region_short": "France, USD",
-    "checked_on": "2026-11-22",
-    "source_url": "https://www.renderforest.com/pricing",
+    "alt_price": "€159 per month, €1,908 billed annually",
+    "region_short": "France, EUR",
+    "checked_on": "2026-12-06",
+    "source_url": "https://www.renderforest.com/subscription",
     "page_url": "https://twistavo.com/ai-tool-pricing/renderforest",
     "kind": null
   },
@@ -2710,7 +2864,7 @@
     "period": "per month, no subscription fee; credits bought as you go",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.resemble.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/resemble-ai",
     "kind": "usage"
@@ -2724,7 +2878,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$280 per month billed annually (save $840/yr)",
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.resemble.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/resemble-ai",
     "kind": null
@@ -2738,23 +2892,9 @@
     "period": "per month, billed monthly",
     "alt_price": "$800 per month billed annually (save $2,400/yr)",
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.resemble.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/resemble-ai",
-    "kind": null
-  },
-  {
-    "tool": "Riverside",
-    "tool_slug": "riverside",
-    "category": "editing",
-    "plan": "Free",
-    "price": "$0",
-    "period": "per month",
-    "alt_price": null,
-    "region_short": "France, USD",
-    "checked_on": "2026-11-26",
-    "source_url": "https://riverside.com/pricing",
-    "page_url": "https://twistavo.com/ai-tool-pricing/riverside",
     "kind": null
   },
   {
@@ -2766,7 +2906,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$24 per month billed annually ($288)",
     "region_short": "France, USD",
-    "checked_on": "2026-11-26",
+    "checked_on": "2026-12-06",
     "source_url": "https://riverside.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/riverside",
     "kind": null
@@ -2780,7 +2920,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$34 per month billed annually ($408)",
     "region_short": "France, USD",
-    "checked_on": "2026-11-26",
+    "checked_on": "2026-12-06",
     "source_url": "https://riverside.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/riverside",
     "kind": null
@@ -2794,7 +2934,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$79 per month billed annually",
     "region_short": "France, USD",
-    "checked_on": "2026-11-26",
+    "checked_on": "2026-12-06",
     "source_url": "https://riverside.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/riverside",
     "kind": null
@@ -2808,7 +2948,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.scenario.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/scenario",
     "kind": null
@@ -2822,7 +2962,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.scenario.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/scenario",
     "kind": null
@@ -2836,7 +2976,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-07",
     "source_url": "https://www.scenario.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/scenario",
     "kind": null
@@ -2850,7 +2990,7 @@
     "period": "per hour of audio or video, prorated to the second, no subscription",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://sonix.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/sonix",
     "kind": "usage"
@@ -2864,7 +3004,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$275 per year, billed annually",
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://sonix.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/sonix",
     "kind": null
@@ -2878,7 +3018,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$550 per year, billed annually",
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://sonix.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/sonix",
     "kind": null
@@ -2892,7 +3032,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$880 per year, billed annually",
     "region_short": "France, USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://sonix.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/sonix",
     "kind": null
@@ -2906,7 +3046,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://spline.design/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/spline",
     "kind": null
@@ -2920,7 +3060,7 @@
     "period": "per seat per month, billed annually",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://spline.design/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/spline",
     "kind": null
@@ -2934,7 +3074,7 @@
     "period": "per seat per month, billed annually",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://spline.design/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/spline",
     "kind": null
@@ -2948,7 +3088,7 @@
     "period": "per seat per month, billed annually",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://spline.design/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/spline",
     "kind": null
@@ -2962,8 +3102,8 @@
     "period": "per month, billed yearly ($120 per year)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
-    "source_url": "https://www.steve.ai/pricing",
+    "checked_on": "2026-12-06",
+    "source_url": "https://app.steve.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/steve-ai",
     "kind": null
   },
@@ -2976,8 +3116,8 @@
     "period": "per month, billed yearly ($228 per year)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
-    "source_url": "https://www.steve.ai/pricing",
+    "checked_on": "2026-12-06",
+    "source_url": "https://app.steve.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/steve-ai",
     "kind": null
   },
@@ -2990,8 +3130,8 @@
     "period": "per month, billed yearly ($468 per year)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-28",
-    "source_url": "https://www.steve.ai/pricing",
+    "checked_on": "2026-12-06",
+    "source_url": "https://app.steve.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/steve-ai",
     "kind": null
   },
@@ -3046,7 +3186,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-06",
     "source_url": "https://suno.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/suno",
     "kind": null
@@ -3060,7 +3200,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$8 per month billed yearly ($96/year)",
     "region_short": "France, USD",
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-06",
     "source_url": "https://suno.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/suno",
     "kind": null
@@ -3074,7 +3214,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$24 per month billed yearly ($288/year)",
     "region_short": "France, USD",
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-06",
     "source_url": "https://suno.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/suno",
     "kind": null
@@ -3088,7 +3228,7 @@
     "period": "per month, billed monthly",
     "alt_price": "$100 per month billed yearly ($1,200/year)",
     "region_short": "France, USD",
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-06",
     "source_url": "https://suno.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/suno",
     "kind": null
@@ -3102,7 +3242,7 @@
     "period": "per month access fee, plus pay as you go",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.tavus.io/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/tavus",
     "kind": null
@@ -3116,7 +3256,7 @@
     "period": "per month access fee, plus pay as you go",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.tavus.io/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/tavus",
     "kind": null
@@ -3130,7 +3270,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.tavus.io/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/tavus",
     "kind": null
@@ -3144,7 +3284,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-27",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.tavus.io/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/tavus",
     "kind": null
@@ -3158,7 +3298,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.topazlabs.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/topaz-labs",
     "kind": null
@@ -3172,7 +3312,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.topazlabs.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/topaz-labs",
     "kind": null
@@ -3186,7 +3326,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.topazlabs.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/topaz-labs",
     "kind": null
@@ -3200,7 +3340,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.topazlabs.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/topaz-labs",
     "kind": null
@@ -3214,7 +3354,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "USD",
-    "checked_on": "2026-11-22",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.topazlabs.com/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/topaz-labs",
     "kind": null
@@ -3284,7 +3424,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://upscale.media/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/upscale-media",
     "kind": null
@@ -3294,11 +3434,11 @@
     "tool_slug": "upscale-media",
     "category": "upscaling",
     "plan": "Subscription Plan (default option shown)",
-    "price": "€63.95",
-    "period": "billed yearly (auto-renews), shown as €0.01 per credit; €38.37 was shown as the sale price",
+    "price": "€64.67",
+    "period": "billed yearly (auto-renews), shown as €0.01 per credit; €38.80 was shown as the sale price",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://upscale.media/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/upscale-media",
     "kind": null
@@ -3308,11 +3448,11 @@
     "tool_slug": "upscale-media",
     "category": "upscaling",
     "plan": "Subscription Plan (default option shown, billed monthly)",
-    "price": "€16.44",
-    "period": "per month, billed monthly (auto-renews monthly), shown as €0.03 per credit; €9.86 was shown as the sale price",
+    "price": "€16.62",
+    "period": "per month, billed monthly (auto-renews monthly), shown as €0.03 per credit; €9.97 was shown as the sale price",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://upscale.media/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/upscale-media",
     "kind": null
@@ -3322,11 +3462,11 @@
     "tool_slug": "upscale-media",
     "category": "upscaling",
     "plan": "Pay as you go, 30 + 6 credits",
-    "price": "€7.30",
+    "price": "€7.38",
     "period": "one-time payment",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://upscale.media/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/upscale-media",
     "kind": "one-time"
@@ -3336,11 +3476,11 @@
     "tool_slug": "upscale-media",
     "category": "upscaling",
     "plan": "Pay as you go, 65 + 13 credits",
-    "price": "€10.96",
+    "price": "€11.08",
     "period": "one-time payment",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://upscale.media/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/upscale-media",
     "kind": "one-time"
@@ -3350,11 +3490,11 @@
     "tool_slug": "upscale-media",
     "category": "upscaling",
     "plan": "Pay as you go, 250 + 50 credits",
-    "price": "€27.40",
+    "price": "€27.71",
     "period": "one-time payment",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://upscale.media/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/upscale-media",
     "kind": "one-time"
@@ -3364,11 +3504,11 @@
     "tool_slug": "upscale-media",
     "category": "upscaling",
     "plan": "Pay as you go, 600 + 120 credits",
-    "price": "€50.24",
+    "price": "€50.81",
     "period": "one-time payment",
     "alt_price": null,
     "region_short": "France, EUR",
-    "checked_on": "2026-11-28",
+    "checked_on": "2026-12-07",
     "source_url": "https://upscale.media/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/upscale-media",
     "kind": "one-time"
@@ -3382,7 +3522,7 @@
     "period": "free, credits given every day",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-24",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.vidnoz.com/pricing.html",
     "page_url": "https://twistavo.com/ai-tool-pricing/vidnoz",
     "kind": null
@@ -3396,7 +3536,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-24",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.vidnoz.com/pricing.html",
     "page_url": "https://twistavo.com/ai-tool-pricing/vidnoz",
     "kind": null
@@ -3410,7 +3550,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-24",
+    "checked_on": "2026-12-06",
     "source_url": "https://www.vidnoz.com/pricing.html",
     "page_url": "https://twistavo.com/ai-tool-pricing/vidnoz",
     "kind": null
@@ -3424,7 +3564,7 @@
     "period": "per month",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://voice.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/voice-ai",
     "kind": null
@@ -3438,7 +3578,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://voice.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/voice-ai",
     "kind": null
@@ -3452,7 +3592,7 @@
     "period": "per month, billed monthly (regular price; first month discounted that day)",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://voice.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/voice-ai",
     "kind": null
@@ -3466,7 +3606,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://voice.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/voice-ai",
     "kind": null
@@ -3480,7 +3620,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://voice.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/voice-ai",
     "kind": null
@@ -3494,7 +3634,7 @@
     "period": "per month, billed monthly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://voice.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/voice-ai",
     "kind": null
@@ -3508,7 +3648,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://voice.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/voice-ai",
     "kind": null
@@ -3522,7 +3662,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://voice.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/voice-ai",
     "kind": null
@@ -3536,7 +3676,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://voice.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/voice-ai",
     "kind": null
@@ -3550,7 +3690,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://voice.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/voice-ai",
     "kind": null
@@ -3564,7 +3704,7 @@
     "period": "per month, billed yearly",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-07",
     "source_url": "https://voice.ai/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/voice-ai",
     "kind": null
@@ -3578,7 +3718,7 @@
     "period": "free",
     "alt_price": null,
     "region_short": "France, USD",
-    "checked_on": "2026-11-24",
+    "checked_on": "2026-12-07",
     "source_url": "https://create.wan.video/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/wan",
     "kind": null
@@ -3592,7 +3732,7 @@
     "period": "per month, billed yearly",
     "alt_price": "$10 shown next to the yearly price, which is labelled 50% off",
     "region_short": "France, USD",
-    "checked_on": "2026-11-24",
+    "checked_on": "2026-12-07",
     "source_url": "https://create.wan.video/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/wan",
     "kind": null
@@ -3606,7 +3746,7 @@
     "period": "per month, billed yearly",
     "alt_price": "$40 shown next to the yearly price, which is labelled 50% off",
     "region_short": "France, USD",
-    "checked_on": "2026-11-24",
+    "checked_on": "2026-12-07",
     "source_url": "https://create.wan.video/pricing",
     "page_url": "https://twistavo.com/ai-tool-pricing/wan",
     "kind": null
