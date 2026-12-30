@@ -1,4 +1,44 @@
-# AI tool prices
+# AI tool pricing 2026: plan prices, and the cost to replace a person in a video
+
+**Who publishes this:** Twistavo (AZERIA IT SAS) publishes this repository and is one of the tools compared below. For one person in a 10-second clip, Twistavo is the most expensive of the ten tools in the table; the nine others cost less.
+
+## Replace a person in an existing video: price for 1, 10 and 60 seconds
+
+Ten tools that put another person into a video you already have, for one person replaced at about 720p. US dollars, before tax, lowest 10-second price first. Every price was read on the tool's official page on 2026-12-30.
+
+| Tool | 1 s | 10 s | 60 s | People per scene | Longest clip | Original sound | Plan used (10 s; 60 s) | Read on |
+|---|---|---|---|---|---|---|---|---|
+| [Artificial Studio (PixVerse Swap)](https://www.artificialstudio.ai/create/character-replace-video) | $0.055 | $0.55 | $3.32 (2 clips) | 1 | 30 s | kept | Starter, $9 a month, 1,300 credits | 2026-12-30 |
+| [Pruna P-Video 2 Pro Replace (API)](https://www.pruna.ai/p-video-2-pro-replace) | $0.100 | $1.00 | $6.00 | up to 2 | 120 s | kept | None, billed by the second | 2026-12-30 |
+| [Viggle Remake](https://viggle.ai/tools/character-swap) | $0.125 | $1.25 | $7.49 | a whole cast, no number given | 300 s | kept | Pro, $9.99 a month, 80 credits | 2026-12-30 |
+| [EZ Character](https://ezcharacter.com/character-swap) | $0.129 | $1.29 | $5.40 | up to 3 | not stated | kept by default | One-time pack, $5, 350 credits; Lite, $9 a month, 900 credits | 2026-12-30 |
+| [Magic Hour (MiniMax H3)](https://magichour.ai/products/character-replace) | $0.240 | $2.40 | $14.40 (2 clips) | 1 | 30 s | not stated | $10 one-time credit pack; $10 one-time credit packs (two) | 2026-12-30 |
+| [EaseGen](https://easegen.ai/ai-character-swap-video) | $0.283 | $2.83 | $6.79 (2 clips) | 1 | 30 s | kept | One-time pack, $4.99, 300 credits; Standard, $9.99 a month, 1,500 credits | 2026-12-30 |
+| [Revid Character Swap (Base)](https://www.revid.ai/tools/character-swap) | $0.293 | $2.93 | $17.55 | up to 4 | 120 s | kept | Growth, $39 a month, 2,000 credits | 2026-12-30 |
+| [Coura AI Character Swap](https://coura.ai/ai-character-swap) | $0.297 | $2.97 | $13.46 (4 clips) | 1 | 15 s | not stated | Basic, $9.90 a month, 1,000 credits; Standard, $29.90 a month, 4,000 credits | 2026-12-30 |
+| [eroq Replace Pro](https://eroq.ai/tools/ai-character-swap) | $0.300 | $3.10 | $16.45 (6 clips) | up to 4 | 10 s | kept | Starter pack, $9.99 once, 1,000 credits; Plus pack, $24.99 once, 2,750 credits | 2026-12-30 |
+| [Twistavo Scene Recast (ours)](https://twistavo.com/pricing) | $0.399 | $3.99 | $13.50 | up to 4 | 120 s | kept | Mini, $3.99 a month, 180 credits; Starter, $15 a month, 1,200 credits | 2026-12-30 |
+
+**When another tool is cheaper than Twistavo**
+
+- 10 seconds, one person: all nine others are cheaper, from $0.55 (Artificial Studio) to $3.10 (eroq), against $3.99.
+- 60 seconds, one person: Artificial Studio, EZ Character, Pruna, EaseGen, Viggle and Coura are cheaper than our $13.50. Magic Hour, eroq and Revid cost more.
+- Several people in one scene: Pruna (up to 2), EZ Character (up to 3), Viggle, Revid and eroq (up to 4) are cheaper for 10 seconds. Twistavo asks the same price for 1 to 4 people.
+
+**How to read the prices**
+
+- A price is the share of a purchase that the clip uses: credits for the clip × plan price ÷ plan credits. The purchase is the cheapest one listed whose credits cover the whole clip. You pay for the full plan or pack the first time.
+- The 1-second price is the rate on the cheapest purchase. Several tools bill or accept a minimum length, given in the CSV as `shortest_clip_s`.
+- "(2 clips)" means the tool stops before 60 seconds, so the video has to be cut into that many parts.
+- "Not stated" means we did not find the information on the official page. It does not mean "no".
+- Viggle publishes no fixed rate for Remake. Its price is an estimate from the tests shown on its own page (6 credits for a 6-second clip).
+- eroq adds one picture of the new person (10 credits), counted once here.
+- Revid shows its $39 price next to a struck-through $99. We use $39, the price asked on the day we read it.
+- These are prices, not a quality ranking.
+
+Data: [`data/replace-person-in-video.csv`](data/replace-person-in-video.csv), with the pricing page, the shortest clip and a note for each tool. How we read and date prices: [our method](https://twistavo.com/how-we-check-prices).
+
+## Plan prices of AI creative tools
 
 Public list prices of AI creative tools, read on each vendor's own pricing page on the date shown. Promotional prices excluded.
 
@@ -15,9 +55,10 @@ Public list prices of AI creative tools, read on each vendor's own pricing page 
 
 - `data/plans.csv` and `data/plans.json`: one row per plan that has a price.
 - `data/tools.csv`: one row per tool.
+- `data/replace-person-in-video.csv`: one row per tool that replaces a person in a video, with the price for 1, 10 and 60 seconds.
 - `LICENSE`: full text of CC BY 4.0.
 
-The data files are generated from the records behind twistavo.com/ai-tool-pricing by `scripts/seo/export-tool-pricing-dataset.mjs` in the Twistavo code base. No value is typed by hand.
+The plan files (`plans.*`, `tools.csv`) are generated from the records behind twistavo.com/ai-tool-pricing by `scripts/seo/export-tool-pricing-dataset.mjs` in the Twistavo code base. No value is typed by hand.
 
 ## Columns: plans.csv and plans.json
 
@@ -35,6 +76,21 @@ The data files are generated from the records behind twistavo.com/ai-tool-pricin
 | `source_url` | Vendor pricing page the price comes from |
 | `page_url` | Tool page on twistavo.com |
 | `kind` | `one-time` (paid once), `usage` (pay as you go, no recurring fee) or `recurring` (a value reserved for later: no row uses it in this release), when the vendor page states it. Empty when not stated (`null` in JSON); such a plan is read as a regular plan |
+
+## Columns: replace-person-in-video.csv
+
+| Column | Meaning |
+|---|---|
+| `tool`, `resolution` | Tool (and model, when the tool has several) and the output size priced |
+| `price_1s_usd` | Rate for one second on the cheapest purchase, to a tenth of a cent |
+| `price_10s_usd`, `price_60s_usd` | Price of the clip on the purchase named in `plan_used_10s` and `plan_used_60s` |
+| `clips_for_60s` | Number of parts needed for 60 seconds. Empty when the longest clip is not stated |
+| `people_per_scene` | Most people replaced in one run at this price |
+| `shortest_clip_s`, `longest_clip_s` | Limits in seconds for one clip |
+| `original_sound` | Whether the sound of your video is kept |
+| `official_url`, `price_url` | Official pages the facts and the prices come from |
+| `read_on` | Date the pages were read (YYYY-MM-DD) |
+| `note` | Condition that changes the price |
 
 ## Columns: tools.csv
 
@@ -56,7 +112,7 @@ Ranking rule for `cheapest_*`: paid plans come first. A plan priced above 0 that
 
 Rule for `entry_*`: a one-time purchase above 0 comes first (the cheapest, in the currency of the cheapest regular paid plan when there is one), else the first pay-as-you-go plan. A one-time price is called cheaper (`entry_cheaper` = `yes`) only when it is below the stated price of every regular paid plan in the same currency. A regular plan's first charge is never below its stated price, so no period or currency is converted to say so. Pay as you go is never called cheaper: a rate and a plan price differ in unit.
 
-## Methodology
+## Methodology of the plan prices
 
 1. Each vendor pricing page is fetched with a plain curl request, logged out. Its visible text is saved.
 2. Each value is copied from that saved text. Nothing is rounded or converted. The only calculations are the ranking rule for `cheapest_*` and the comparison for `entry_cheaper`.
@@ -65,6 +121,11 @@ Rule for `entry_*`: a one-time purchase above 0 comes first (the cheapest, in th
 5. The `checked_on` date applies to every value in its row. Prices change. Check the vendor page before you rely on a number.
 
 ## Changes
+
+### 2026-12-30
+
+- New table and file `data/replace-person-in-video.csv`: ten tools, price for 1, 10 and 60 seconds.
+- The plan files are unchanged.
 
 ### 2026-12-09
 
