@@ -1,6 +1,7 @@
 tool,field,value,exact_words,source_url,read_on
 Magic Hour Face Swap Video,longest_clip,"66 min at 480p, 55 min at 720p, 47 min at 1080p (paid)","one swap in the full editor can run up to 66 minutes at 480p, 55 at 720p or 47 at 1080p",https://magichour.ai/products/face-swap/video,2026-12-31
 Magic Hour Face Swap Video,people_per_clip,"up to 3 without an account, more when signed in",Pick faces works with up to three faces; use the signed-in Dashboard to swap more.,https://help.magichour.ai/en/articles/12612994-face-swap-video-length-free-daily-limits-supported-files-and-multi-face-options,2026-12-31
+Magic Hour Face Swap Video,output_resolution,480p free; up to 4K paid,The free video route produces 480p watermarked results,https://help.magichour.ai/en/articles/12612994-face-swap-video-length-free-daily-limits-supported-files-and-multi-face-options,2026-12-31
 Magic Hour Face Swap Video,output_resolution,480p free; up to 4K paid,"unlocks 720p, 1080p and 4K when the source supports it",https://magichour.ai/products/face-swap/video,2026-12-31
 Magic Hour Face Swap Video,original_sound,kept,The exported video keeps the original audio from the part of the clip you process.,https://magichour.ai/products/face-swap/video,2026-12-31
 Magic Hour Face Swap Video,what_is_replaced,face only,"Upload your video and a clear replacement photo, then click Swap Faces",https://magichour.ai/products/face-swap/video,2026-12-31
@@ -11,9 +12,11 @@ Magic Hour Face Swap Video,video_formats,"MP4, M4V, MOV, WebM","MP4, M4V, MOV, a
 Magic Hour Face Swap Video,pasted_link,"yes, YouTube, after sign-in","After you sign in, you can also paste a YouTube URL in the editor.",https://magichour.ai/products/face-swap/video,2026-12-31
 Magic Hour Face Swap Video,free_try,"first 10 s, 3 swaps a day","Without an account, you get 3 free swaps per day across videos and GIFs.",https://magichour.ai/products/face-swap/video,2026-12-31
 Remaker Face Swap Video (API),longest_clip,"under 30 min, under 500 MB",The video should be less than thirty minutes in length and smaller than 500MB.,https://remaker.ai/docs/api/face-swap-video/,2026-12-31
-Remaker Face Swap Video (API),what_is_replaced,face only,pictures with faces,https://remaker.ai/docs/api/face-swap-video/,2026-12-31
+Remaker Face Swap Video (API),what_is_replaced,face only,AI Face Swap Video,https://remaker.ai/docs/api/face-swap-video/,2026-12-31
+Remaker Face Swap Video (API),account_needed,"yes, an API key",make sure you have obtained the API key,https://remaker.ai/docs/api/face-swap-video/,2026-12-31
 Remaker Face Swap Video (API),pasted_link,"yes, address of a video file",An accessible video URL.,https://remaker.ai/docs/api/face-swap-video/,2026-12-31
-Akool Face Swap,longest_clip,30 s free; 5 min Starter and Pro; 10 min Pro Max; 15 min Business,Business: up to 15 minutes (1GB).,https://akool.com/apps/face-swap,2026-12-31
+Akool Face Swap,longest_clip,30 s free; 5 min Starter and Pro; 10 min Pro Max; 15 min Business,Free: up to 30 seconds (150MB). Starter and Pro: up to 5 minutes (300MB). Pro Max: up to 10 minutes (500MB). Business: up to 15 minutes (1GB).,https://akool.com/apps/face-swap,2026-12-31
+Akool Face Swap,output_resolution,720p free; up to 4K,output up to 720p,https://akool.com/apps/face-swap,2026-12-31
 Akool Face Swap,output_resolution,720p free; up to 4K,"Export up to 4K, depending on your target asset.",https://akool.com/apps/face-swap,2026-12-31
 Akool Face Swap,what_is_replaced,face only,"Akool detects the faces in the clip, swaps the one you choose across every frame",https://akool.com/apps/face-swap,2026-12-31
 Akool Face Swap,app_to_install,no,There is nothing to install.,https://akool.com/apps/face-swap,2026-12-31
@@ -23,19 +26,22 @@ Akool Face Swap,video_formats,"MP4, MOV, AVI, MKV, WebM","Videos in MP4, MOV, AV
 Akool Face Swap,pasted_link,yes,"You can upload up to 50 files at once, or paste video links.",https://akool.com/apps/face-swap,2026-12-31
 Akool Face Swap,free_try,videos up to 30 s,Free plan: videos up to 30 seconds (150MB).,https://akool.com/apps/face-swap,2026-12-31
 Morphic Recast,longest_clip,5 min,"Morphic Recast takes a whole video of up to 5 minutes in one pass, cuts and all.",https://morphic.com/resources/how-to/recast-long-videos,2026-12-31
-Morphic Recast,people_per_clip,"several, no number given",one photo per new person,https://morphic.com/resources/recast,2026-12-31
+Morphic Recast,people_per_clip,"several, no number given",Add one photo for each person you replace,https://morphic.com/resources/recast,2026-12-31
 Morphic Recast,original_sound,kept,The recast keeps the original soundtrack.,https://morphic.com/resources/recast/product-demo-video,2026-12-31
-Morphic Recast,what_is_replaced,whole person,the new people wear the clothes in their photos,https://morphic.com/resources/recast,2026-12-31
+Morphic Recast,what_is_replaced,whole person; the clothes in the video stay unless asked,"It replaces the whole person, not just the face.",https://morphic.com/resources/recast,2026-12-31
+Morphic Recast,what_is_replaced,whole person; the clothes in the video stay unless asked,The clothes in the video stay unless the prompt asks for others or moves the scene,https://morphic.com/resources/recast,2026-12-31
 Morphic Recast,account_needed,"yes, on a paid plan","Running a tool needs a Morphic account on a paid plan, since tools use credits.",https://morphic.com/tools/recast,2026-12-31
 Morphic Recast,free_try,no,"Running a tool needs a Morphic account on a paid plan, since tools use credits.",https://morphic.com/tools/recast,2026-12-31
 Viggle Remake,longest_clip,5 min,Remake takes 5 seconds to 5 minutes,https://viggle.ai/tools/character-swap,2026-12-31
-Viggle Remake,people_per_clip,"several, no number given","Several in Remake, each a different character",https://viggle.ai/tools/character-swap,2026-12-31
+Viggle Remake,people_per_clip,"several, no limit given; one example shows five characters","Several in Remake, each a different character",https://viggle.ai/tools/character-swap,2026-12-31
+Viggle Remake,people_per_clip,"several, no limit given; one example shows five characters",The first example runs 1:56 with five characters.,https://viggle.ai/tools/character-swap,2026-12-31
 Viggle Remake,output_resolution,720p,"720p, 24 fps, original sound",https://viggle.ai/tools/character-swap,2026-12-31
 Viggle Remake,original_sound,kept,"Your clip's soundtrack is kept, not regenerated",https://viggle.ai/tools/character-swap,2026-12-31
 Viggle Remake,what_is_replaced,whole person,It swaps a person in existing footage for a different character,https://viggle.ai/tools/character-swap,2026-12-31
 Viggle Remake,account_needed,"yes, on a paid plan",Remake is in every paid plan,https://viggle.ai/tools/character-swap,2026-12-31
 Viggle Remake,watermark,none on paid plans,No watermark,https://viggle.ai/pricing,2026-12-31
 Viggle Remake,free_try,"not for Remake; daily credits in Mix (clips of 5 to 15 s), with a watermark",Free accounts get daily credits; free videos carry a watermark.,https://viggle.ai/tools/character-swap,2026-12-31
+VidMage Video Face Swap,longest_clip,15 s free; 5 min paid,Free users can swap up to 15 seconds per clip,https://vidmage.ai/video-face-swap,2026-12-31
 VidMage Video Face Swap,longest_clip,15 s free; 5 min paid,Subscribers can swap up to 300 seconds per clip and 1024MB per file,https://vidmage.ai/video-face-swap,2026-12-31
 VidMage Video Face Swap,people_per_clip,up to 4,VidMage detects and swaps up to four different faces in a single video clip,https://vidmage.ai/video-face-swap,2026-12-31
 VidMage Video Face Swap,output_resolution,up to 4K in the Mac app,with output up to 4K on the Mac app,https://vidmage.ai/video-face-swap,2026-12-31
@@ -50,11 +56,10 @@ Pruna P-Video 2 Pro Replace (API),longest_clip,2 min,Replace people in videos up
 Pruna P-Video 2 Pro Replace (API),people_per_clip,up to 2,Swap up to two people in a video,https://www.pruna.ai/p-video-2-pro-replace,2026-12-31
 Pruna P-Video 2 Pro Replace (API),output_resolution,480p to 4K (upscaled above 768p),with output resolutions from 480p to 4K,https://www.pruna.ai/p-video-2-pro-replace,2026-12-31
 Pruna P-Video 2 Pro Replace (API),original_sound,kept,"preserving the original scene, motion, and audio",https://www.pruna.ai/p-video-2-pro-replace,2026-12-31
-Pruna P-Video 2 Pro Replace (API),what_is_replaced,whole person,puts the person from a picture into a source video,https://docs.api.pruna.ai/guides/models/p-video-2-pro-replace,2026-12-31
 Pruna P-Video 2 Pro Replace (API),account_needed,"yes, an API key",apikey: YOUR_API_KEY,https://docs.api.pruna.ai/guides/models/p-video-2-pro-replace,2026-12-31
 Pruna P-Video 2 Pro Replace (API),video_formats,"MP4, MOV, WebM","Source video URL (MP4, MOV or WebM, 1–120 s, up to 8K).",https://docs.api.pruna.ai/guides/models/p-video-2-pro-replace,2026-12-31
 Pruna P-Video 2 Pro Replace (API),pasted_link,"yes, address of a video file","Source video URL (MP4, MOV or WebM, 1–120 s, up to 8K).",https://docs.api.pruna.ai/guides/models/p-video-2-pro-replace,2026-12-31
-Revid Character Swap,longest_clip,2 min,Longer videos are split automatically (up to 120s total).,https://www.revid.ai/tools/character-swap,2026-12-31
+Revid Character Swap,longest_clip,2 min,"Up to 2 minutes, cut on the scene changes and re-assembled",https://www.revid.ai/tools/character-swap,2026-12-31
 Revid Character Swap,people_per_clip,up to 4,"Up to 4 people swapped at once, one photo each, left to right",https://www.revid.ai/tools/character-swap,2026-12-31
 Revid Character Swap,original_sound,kept,The original audio is kept,https://www.revid.ai/tools/character-swap,2026-12-31
 Revid Character Swap,what_is_replaced,whole person,the whole person rather than a pasted-on face,https://www.revid.ai/tools/character-swap,2026-12-31
@@ -67,7 +72,7 @@ Twistavo Scene Recast (ours),original_sound,kept,"The camera, the place, the mov
 Twistavo Scene Recast (ours),what_is_replaced,whole person,"the face, hair, clothes and build come from your photo",https://twistavo.com/scene-recast-user-guide,2026-12-31
 Twistavo Scene Recast (ours),app_to_install,no,It runs in your browser: nothing to install.,https://twistavo.com/scene-recast-user-guide,2026-12-31
 Twistavo Scene Recast (ours),works_on_a_phone,"yes, in the browser","works in the browser of a phone, a tablet or a computer",https://twistavo.com/scene-recast-user-guide,2026-12-31
-Twistavo Scene Recast (ours),account_needed,yes,Create free account,https://twistavo.com/scene-recast-user-guide,2026-12-31
+Twistavo Scene Recast (ours),account_needed,yes,"Yes, an account is needed: the body swap does not run without signing up.",https://twistavo.com/use-cases/replace-a-character-in-a-video,2026-12-31
 Twistavo Scene Recast (ours),watermark,small mark until the first purchase,Downloads carry a small twistavo.com mark until your first purchase.,https://twistavo.com/replace-a-person-in-a-video-without-watermark,2026-12-31
 Twistavo Scene Recast (ours),video_formats,"MP4, MOV","MP4 or MOV, up to 200 MB",https://twistavo.com/scene-recast-user-guide,2026-12-31
 Twistavo Scene Recast (ours),pasted_link,no,"The studio has no field for a TikTok, Instagram or YouTube link: it needs the file.",https://twistavo.com/scene-recast-user-guide,2026-12-31
@@ -80,31 +85,37 @@ Krea Video Swap,what_is_replaced,face or whole person,"it replaces a person, fac
 Krea Video Swap,account_needed,"yes, on a paid plan",Clips up to 30 seconds · Up to 1080p · Paid plans,https://www.krea.ai/apps/video-face-swap,2026-12-31
 Krea Video Swap,watermark,none,Krea doesn't add a watermark or logo to Video Swap results,https://www.krea.ai/apps/video-face-swap,2026-12-31
 Krea Video Swap,video_formats,"MP4, MOV, WebM, OGG","Videos in MP4, MOV, WebM, or OGG",https://www.krea.ai/apps/video-face-swap,2026-12-31
-Krea Video Swap,free_try,no,Clips up to 30 seconds · Up to 1080p · Paid plans,https://www.krea.ai/apps/video-face-swap,2026-12-31
+Krea Video Swap,free_try,no,No. Video Swap needs a paid Krea plan,https://www.krea.ai/apps/video-face-swap,2026-12-31
 Artificial Studio Character Replace,longest_clip,30 s,in clips up to 30 seconds,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
-Artificial Studio Character Replace,people_per_clip,up to 4,Swap up to 4 people at once,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
-Artificial Studio Character Replace,output_resolution,up to 1080p,in up to 1080p,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
+Artificial Studio Character Replace,people_per_clip,up to 4 with MiniMax H3 Max Recast; 1 with its other models,MiniMax H3 Max Recast replaces up to 4 people in the same video.,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
+Artificial Studio Character Replace,people_per_clip,up to 4 with MiniMax H3 Max Recast; 1 with its other models,The other models replace one person per video.,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
+Artificial Studio Character Replace,output_resolution,up to 1080p with MiniMax H3 Max Recast,"MiniMax H3 Max Recast for edited sequences, group shots and 1080p results.",https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
 Artificial Studio Character Replace,original_sound,kept with three of its five models,the sound from your source video stays as it is,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
-Artificial Studio Character Replace,what_is_replaced,whole person,"you can replace up to 4 people in the same video, one photo per person",https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
-Artificial Studio Character Replace,free_try,free account with daily credits,"You can create an Artificial Studio account for free, with no credit card, and get credits every day",https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
+Artificial Studio Character Replace,what_is_replaced,whole person,"replaces the whole character, including face, hair, build and wardrobe",https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
+Artificial Studio Character Replace,free_try,free account with daily credits; the page says most first swaps run on the paid Starter plan,"You can create an Artificial Studio account for free, with no credit card, and get credits every day",https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
+Artificial Studio Character Replace,free_try,free account with daily credits; the page says most first swaps run on the paid Starter plan,most people run their first swaps on the Starter plan,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
 EaseGen Character Swap,longest_clip,30 s,"MP4, MOV, or MKV, 2–30 seconds (max 10 MB)",https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,people_per_clip,1,showing one unobstructed subject,https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,output_resolution,"480p, 580p, 720p","Select 480p, 580p, or 720p Output",https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,original_sound,kept,Preserves source video audio automatically,https://easegen.ai/ai-character-swap-video,2026-12-31
-EaseGen Character Swap,what_is_replaced,whole person,one character photo to replace any person in place,https://easegen.ai/ai-character-swap-video,2026-12-31
+EaseGen Character Swap,what_is_replaced,whole person,"Full AI character swap replaces the entire person—face, hairstyle, outfit, and proportions",https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,app_to_install,no,you can do it in one browser workflow,https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,account_needed,yes,Sign In to Try Free,https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,watermark,none,Watermark-free MP4 exports across all runs,https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,video_formats,"MP4, MOV, MKV","MP4, MOV, or MKV, 2–30 seconds (max 10 MB)",https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,free_try,2 s at 480p,20 sign-up credits cover a 2s 480p test,https://easegen.ai/ai-character-swap-video,2026-12-31
-Magic Hour Character Swap,longest_clip,3 s free; 30 s paid,select a 3- to 30-second section,https://magichour.ai/products/character-replace,2026-12-31
-Magic Hour Character Swap,people_per_clip,1,AI character swap replaces a person in your video with the character in a reference image.,https://magichour.ai/products/character-replace,2026-12-31
+Magic Hour Character Swap,longest_clip,3 s without an account; up to 10 s on a Basic account; 30 s paid,Try up to 3 seconds of your video at 480p without signing up.,https://magichour.ai/products/character-replace,2026-12-31
+Magic Hour Character Swap,longest_clip,3 s without an account; up to 10 s on a Basic account; 30 s paid,Basic accounts without a web credit pack can use up to 10 seconds.,https://magichour.ai/industry-faq/replace-two-people-in-a-video,2026-12-31
+Magic Hour Character Swap,longest_clip,3 s without an account; up to 10 s on a Basic account; 30 s paid,"With a paid plan or web credit pack, this mode supports up to 30 seconds.",https://magichour.ai/industry-faq/replace-two-people-in-a-video,2026-12-31
+Magic Hour Character Swap,people_per_clip,1 in the free preview; up to 3 with MiniMax H3,choose Character Replace with MiniMax H3 and assign a separate image to each of up to 3 people,https://magichour.ai/industry-faq/replace-two-people-in-a-video,2026-12-31
 Magic Hour Character Swap,output_resolution,480p free; up to 1080p paid,supports 720p and 1080p for this edit,https://magichour.ai/products/character-replace,2026-12-31
-Magic Hour Character Swap,what_is_replaced,whole person,"To change just the face, use",https://magichour.ai/products/character-replace,2026-12-31
+Magic Hour Character Swap,what_is_replaced,whole person,"To change clothing and appearance too, choose Character Replace",https://magichour.ai/industry-faq/replace-two-people-in-a-video,2026-12-31
 Magic Hour Character Swap,app_to_install,no,"works in your browser with no account, no sign up, and nothing to install",https://magichour.ai/products/character-replace,2026-12-31
+Magic Hour Character Swap,works_on_a_phone,"yes, in the full editor","On a phone, select one person to add text instructions in MiniMax H3.",https://magichour.ai/industry-faq/replace-two-people-in-a-video,2026-12-31
 Magic Hour Character Swap,account_needed,no for the free preview,"works in your browser with no account, no sign up, and nothing to install",https://magichour.ai/products/character-replace,2026-12-31
 Magic Hour Character Swap,watermark,possible on free results; none on paid,Free character swap video results may include a watermark.,https://magichour.ai/products/character-replace,2026-12-31
-Magic Hour Character Swap,free_try,first 3 s at 480p,Try up to 3 seconds of your video at 480p without signing up.,https://magichour.ai/products/character-replace,2026-12-31
+Magic Hour Character Swap,free_try,"first 3 s at 480p, 3 previews a day (shared with Motion Control)",Try up to 3 seconds of your video at 480p without signing up.,https://magichour.ai/products/character-replace,2026-12-31
+Magic Hour Character Swap,free_try,"first 3 s at 480p, 3 previews a day (shared with Motion Control)",Motion Control and Character Swap share 3 free previews per day on the same network.,https://magichour.ai/products/character-replace,2026-12-31
 Topview Body Swap,longest_clip,30 s,Target video · 4–30 seconds,https://www.topview.ai/video-character-swap,2026-12-31
 Topview Body Swap,what_is_replaced,whole person,"Replace the full person, not just the face, while keeping motion and pose intact.",https://www.topview.ai/video-character-swap,2026-12-31
 Topview Body Swap,app_to_install,no,without installing desktop editing software,https://www.topview.ai/video-character-swap,2026-12-31
@@ -112,21 +123,25 @@ Topview Body Swap,video_formats,"MP4, MOV",MP4/MOV source video,https://www.topv
 Topview Body Swap,free_try,starter credits,You can try body swap AI free with starter credits.,https://www.topview.ai/video-character-swap,2026-12-31
 Coura AI Character Swap,longest_clip,15 s,"MP4 or MOV, 3–15 seconds",https://coura.ai/ai-character-swap,2026-12-31
 Coura AI Character Swap,people_per_clip,1,"One person, one continuous shot.",https://coura.ai/ai-character-swap,2026-12-31
-Coura AI Character Swap,what_is_replaced,whole person,"Her face, curly hair and red jacket come from the photo",https://coura.ai/ai-character-swap,2026-12-31
+Coura AI Character Swap,what_is_replaced,whole person,"Character swap replaces the whole person in a video (face, hair, body and clothes)",https://coura.ai/ai-character-swap,2026-12-31
 Coura AI Character Swap,video_formats,"MP4, MOV","MP4 or MOV, 3–15 seconds",https://coura.ai/ai-character-swap,2026-12-31
 eroq Replace Pro,longest_clip,"10 s a render; up to 60 s from a link, cut into parts",One render covers 2 to 10 seconds.,https://eroq.ai/tools/ai-character-swap,2026-12-31
 eroq Replace Pro,people_per_clip,up to 4,recasts up to 4 people in the same shot,https://eroq.ai/tools/ai-character-swap,2026-12-31
 eroq Replace Pro,output_resolution,768p or 1080p,"The clip renders at 24 fps in 768p, or in HD 1080p",https://eroq.ai/tools/ai-character-swap,2026-12-31
 eroq Replace Pro,original_sound,kept,"The performance stays: timing, gestures, expressions, the camera move and the original audio.",https://eroq.ai/tools/ai-character-swap,2026-12-31
 eroq Replace Pro,what_is_replaced,whole person,every frame is rendered again with them in it,https://eroq.ai/tools/ai-character-swap,2026-12-31
-eroq Replace Pro,works_on_a_phone,"yes, iPhone and Android; browser or app not stated","The studio on iPhone and Android: create, save and share from your phone.",https://eroq.ai/tools/ai-character-swap,2026-12-31
+eroq Replace Pro,works_on_a_phone,Android app on Google Play; iPhone app coming soon; phone browser not stated,"The studio on iPhone and Android: create, save and share from your phone.",https://eroq.ai/tools/ai-character-swap,2026-12-31
+eroq Replace Pro,works_on_a_phone,Android app on Google Play; iPhone app coming soon; phone browser not stated,App Store — coming soon,https://eroq.ai/tools/ai-character-swap,2026-12-31
+eroq Replace Pro,works_on_a_phone,Android app on Google Play; iPhone app coming soon; phone browser not stated,Get it on Google Play,https://eroq.ai/tools/ai-character-swap,2026-12-31
 eroq Replace Pro,pasted_link,"yes, TikTok, Instagram Reel, YouTube Short","paste a TikTok, Instagram Reel or YouTube Short link",https://eroq.ai/tools/ai-character-swap,2026-12-31
 eroq Replace Pro,free_try,"40 credits, enough for the character picture, not for a render",every new account gets 40 free credits with no card,https://eroq.ai/tools/ai-character-swap,2026-12-31
 Media.io AI Character Swap,longest_clip,10 s,up to 200 MB and 4–10 seconds,https://www.media.io/ai/ai-tools/ai-character-swap/ai-body-swap-video,2026-12-31
-Media.io AI Character Swap,what_is_replaced,whole person,What Makes a Full Body Swap Different?,https://www.media.io/ai/ai-tools/ai-character-swap/ai-body-swap-video,2026-12-31
+Media.io AI Character Swap,output_resolution,720p or 1080p,exports in 720p or 1080p,https://www.media.io/ai/ai-tools/ai-character-swap,2026-12-31
+Media.io AI Character Swap,what_is_replaced,whole person,"Character swap replaces the entire character, including face, body, outfit",https://www.media.io/ai/ai-tools/ai-character-swap,2026-12-31
 Media.io AI Character Swap,watermark,none on paid plans,Paid plans unlock more generations and watermark-free downloads.,https://www.media.io/ai/ai-tools/ai-character-swap,2026-12-31
 Media.io AI Character Swap,video_formats,"MP4, MOV","Supports .mp4/.mov; max 200MB, 4–10s",https://www.media.io/ai/ai-tools/ai-character-swap/ai-body-swap-video,2026-12-31
-Media.io AI Character Swap,free_try,free credits,You can try Media.io AI Character Swap online with free credits.,https://www.media.io/ai/ai-tools/ai-character-swap,2026-12-31
+Media.io AI Character Swap,free_try,free credits; the page warns that free use may change,You can try Media.io AI Character Swap online with free credits.,https://www.media.io/ai/ai-tools/ai-character-swap,2026-12-31
+Media.io AI Character Swap,free_try,free credits; the page warns that free use may change,"Free usage, credit requirements, export options and watermark rules may change",https://www.media.io/ai/ai-tools/ai-character-swap/ai-body-swap-video,2026-12-31
 EZ Character,people_per_clip,up to 3,Upload a source video and up to three identity reference images.,https://ezcharacter.com/character-swap,2026-12-31
 EZ Character,output_resolution,720p or 1080p,Render at 720p or 1080p,https://ezcharacter.com/character-swap,2026-12-31
 EZ Character,original_sound,kept by default,Keep source audio is on by default,https://ezcharacter.com/character-swap,2026-12-31
