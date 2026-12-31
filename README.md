@@ -1,32 +1,34 @@
 # Which AI tool can replace a person in a video? Limits and prices of 19 tools, and plan prices of 64 AI tools (2026)
 
-Five of the 19 tools replace a whole person in a video of more than one minute: Morphic Recast and Viggle Remake (up to 5 minutes), then Revid, VidGuy and Twistavo (up to 2 minutes). Twistavo (AZERIA IT SAS) publishes this repository and is one of the tools compared. For one person in a 10-second video, the lowest price we read is $0.20 by API (Viggle) and $0.55 on a website (Artificial Studio); Twistavo costs $3.99, the most of the ten tools in the price table.
+Six of the 19 tools replace a whole person in a video of more than one minute: Morphic Recast and Viggle Remake (up to 5 minutes), then Pruna (by API), Revid, VidGuy and Twistavo (up to 2 minutes). Twistavo (AZERIA IT SAS) publishes this repository and is one of the tools compared. For one person in a 10-second video, the lowest price we read is $0.20 by API (Viggle) and, on a website that prints its rate, $0.55 (Artificial Studio); Twistavo costs $3.99, the most of the ten tools in the price table.
 
 For any other length or number of people, use our free calculator: [How much does it cost to replace a person in a video with AI?](https://github.com/AZERIA-IT/replace-person-in-video-cost-calculator)
 
 ## How much does it cost to replace a person in a video of 1, 10 or 60 seconds?
 
-Ten tools that put another person into a video you already have, for one person replaced at about 720p. US dollars, before tax, lowest 10-second price first. Every price was read on the tool's official page, on the date in the last column. Viggle has two rows: its API and its website do not cost the same.
+Ten tools that put another person into a video you already have, for one person replaced at about 720p. US dollars, before tax, lowest 10-second price first. Every price was read on the tool's official page on 2026-12-31. Viggle has three rows and Pruna two, because their models do not cost the same.
 
 | Tool | 1 s | 10 s | 60 s | People per scene | Longest clip | Original sound | Plan used (10 s; 60 s) | Read on |
 |---|---|---|---|---|---|---|---|---|
 | [Viggle Remake (API, lite mode)](https://docs.viggle.ai/v1/video/remake) | $0.020 | $0.20 | $1.20 (2 clips) | up to 4 | 45 s | not stated | None, billed by the second | 2026-12-31 |
-| [Artificial Studio (PixVerse Swap)](https://www.artificialstudio.ai/create/character-replace-video) | $0.055 | $0.55 | $3.32 (2 clips) | 1 | 30 s | kept | Starter, $9 a month, 1,300 credits | 2026-12-30 |
-| [Pruna P-Video 2 Pro Replace (API)](https://www.pruna.ai/p-video-2-pro-replace) | $0.100 | $1.00 | $6.00 | up to 2 | 120 s | kept | None, billed by the second | 2026-12-30 |
-| [Viggle Remake (website)](https://viggle.ai/tools/character-swap) | $0.125 | $1.25 | $7.49 | a whole cast, no number given | 300 s | kept | Pro, $9.99 a month, 80 credits | 2026-12-30 |
-| [EZ Character](https://ezcharacter.com/character-swap) | $0.129 | $1.29 | $5.40 | up to 3 | not stated | kept by default | One-time pack, $5, 350 credits; Lite, $9 a month, 900 credits | 2026-12-30 |
-| [Magic Hour (MiniMax H3)](https://magichour.ai/products/character-replace) | $0.240 | $2.40 | $9.12 (2 clips) | 1 | 30 s | not stated | $10 one-time credit pack; Creator, $19 a month, 12,000 credits | 2026-12-31 |
-| [EaseGen](https://easegen.ai/ai-character-swap-video) | $0.283 | $2.83 | $6.79 (2 clips) | 1 | 30 s | kept | One-time pack, $4.99, 300 credits; Standard, $9.99 a month, 1,500 credits | 2026-12-30 |
-| [Revid Character Swap (Base)](https://www.revid.ai/tools/character-swap) | $0.293 | $2.93 | $17.55 | up to 4 | 120 s | kept | Growth, $39 a month, 2,000 credits | 2026-12-30 |
-| [Coura AI Character Swap](https://coura.ai/ai-character-swap) | $0.297 | $2.97 | $13.46 (4 clips) | 1 | 15 s | not stated | Basic, $9.90 a month, 1,000 credits; Standard, $29.90 a month, 4,000 credits | 2026-12-30 |
-| [eroq Replace Pro](https://eroq.ai/tools/ai-character-swap) | $0.300 | $3.10 | $16.45 (6 clips) | up to 4 | 10 s | kept | Starter pack, $9.99 once, 1,000 credits; Plus pack, $24.99 once, 2,750 credits | 2026-12-30 |
-| [Twistavo Scene Recast (ours)](https://twistavo.com/pricing) | $0.399 | $3.99 | $13.50 | up to 4 | 120 s | kept | Mini, $3.99 a month, 180 credits; Starter, $15 a month, 1,200 credits | 2026-12-30 |
+| [Pruna P-Video-Replace (API)](https://docs.api.pruna.ai/guides/models/p-video-replace) | $0.030 | $0.30 | $1.80 | up to 3 | not stated | kept | None, billed by the second | 2026-12-31 |
+| [Viggle Mix V5 (website)](https://viggle.ai/tools/character-swap) | ~$0.050 | ~$0.50 | ~$3.00 (4 clips) | up to 5 | 15 s | kept in its own tests | Pro, $9.99 a month, 80 credits | 2026-12-31 |
+| [Artificial Studio (PixVerse Swap)](https://www.artificialstudio.ai/create/character-replace-video) | $0.055 | $0.55 | $3.32 (2 clips) | 1 | 30 s | kept | Starter, $9 a month, 1,300 credits | 2026-12-31 |
+| [Pruna P-Video 2 Pro Replace (API)](https://www.pruna.ai/p-video-2-pro-replace) | $0.100 | $1.00 | $6.00 | up to 2 | 120 s | kept | None, billed by the second | 2026-12-31 |
+| [Viggle Remake (website)](https://viggle.ai/tools/character-swap) | ~$0.125 | ~$1.25 | ~$7.49 | a whole cast, no number given | 300 s | kept | Pro, $9.99 a month, 80 credits | 2026-12-31 |
+| [EZ Character](https://ezcharacter.com/character-swap) | $0.129 | $1.29 | $5.40 | up to 3 | not stated | kept by default | One-time pack, $5, 350 credits; Lite, $9 a month, 900 credits | 2026-12-31 |
+| [Magic Hour (MiniMax H3)](https://magichour.ai/products/character-replace) | $0.240 | $2.40 | $9.12 (2 clips) | up to 3 | 30 s; 60 s by API | not stated | $10 one-time credit pack; Creator, $19 a month, 12,000 credits | 2026-12-31 |
+| [EaseGen](https://easegen.ai/ai-character-swap-video) | $0.283 | $2.83 | $6.79 (2 clips) | 1 | 30 s | kept | One-time pack, $4.99, 300 credits; Standard, $9.99 a month, 1,500 credits | 2026-12-31 |
+| [Revid Character Swap (Base)](https://www.revid.ai/tools/character-swap) | $0.293 | $2.93 | $17.55 | up to 4 | 120 s | kept | Growth, $39 a month, 2,000 credits | 2026-12-31 |
+| [Coura AI Character Swap](https://coura.ai/ai-character-swap) | $0.297 | $2.97 | $13.46 (4 clips) | 1 | 15 s | not stated | Basic, $9.90 a month, 1,000 credits; Standard, $29.90 a month, 4,000 credits | 2026-12-31 |
+| [eroq Replace Pro](https://eroq.ai/tools/ai-character-swap) | $0.300 | $3.10 | $16.45 (6 clips) | up to 4 | 10 s | kept | Starter pack, $9.99 once, 1,000 credits; Plus pack, $24.99 once, 2,750 credits | 2026-12-31 |
+| [Twistavo Scene Recast (ours)](https://twistavo.com/pricing) | $0.399 | $3.99 | $13.50 | up to 4 | 120 s | kept | Mini, $3.99 a month, 180 credits; Starter, $15 a month, 1,200 credits | 2026-12-31 |
 
 ### When is another tool cheaper than Twistavo?
 
-- 10 seconds, one person: all nine others are cheaper, from $0.20 (Viggle's API) or $0.55 on a website (Artificial Studio) to $3.10 (eroq), against $3.99.
+- 10 seconds, one person: all nine others are cheaper, from $0.20 by API (Viggle) or about $0.50 on a website (Viggle, estimate) to $3.10 (eroq), against $3.99.
 - 60 seconds, one person: Viggle, Artificial Studio, EZ Character, Pruna, EaseGen, Magic Hour and Coura are cheaper than our $13.50. eroq and Revid cost more.
-- Several people in one scene: Pruna (up to 2), EZ Character (up to 3), Viggle, Revid and eroq (up to 4) are cheaper for 10 seconds. Twistavo asks the same price for 1 to 4 people.
+- Several people in one scene: Pruna and EZ Character (up to 3), Viggle, Revid and eroq (up to 4) are cheaper for 10 seconds. Twistavo asks the same price for 1 to 4 people.
 
 ### How are these prices calculated?
 
@@ -34,7 +36,8 @@ Ten tools that put another person into a video you already have, for one person 
 - The 1-second price is the rate on the cheapest purchase. Several tools bill or accept a minimum length, given in the CSV as `shortest_clip_s`.
 - "(2 clips)" means the tool stops before 60 seconds, so the video has to be cut into that many parts.
 - "Not stated" means we did not find the information on the official page. It does not mean "no".
-- Viggle's website publishes no fixed rate for Remake, so that row is an estimate from the tests shown on its own page (6 credits for a 6-second clip). Its [API](https://docs.viggle.ai/v1/pricing) does: $0.02 a second in lite mode, $0.05 in planner mode (the default), $0.10 in agent mode.
+- "~" marks an estimate. Viggle's website publishes no fixed rate, so its two rows come from the tests shown on its own page: Mix V5 used 2 credits for 6 seconds and 6 credits for 15 seconds, for one person; Remake used 6 credits for a 6-second clip. Its Mix tool also has free daily credits, with a watermark. Its [API](https://docs.viggle.ai/v1/pricing) has a fixed rate for Remake: $0.02 a second in lite mode, $0.05 in planner mode (the default), $0.10 in agent mode.
+- Welcome offers, first-purchase bonuses and free credits are left out for every tool.
 - eroq adds one picture of the new person (10 credits), counted once here.
 - Revid shows its $39 price next to a struck-through $99. We use $39, the price asked on the day we read it.
 - These are prices, not a quality ranking.
@@ -58,14 +61,13 @@ Eight of the 19 sell one. Lowest price first:
 
 ### Is Twistavo the cheapest single payment?
 
-No. EaseGen, EZ Character, eroq, Magic Hour and Media.io all start lower. For a 30-second clip, our single payment is $29, against $5 at EZ Character (its page says the length follows your clip, but its length setting stops at 20 seconds), $8.99 at EaseGen at 720p ($4.99 at 480p), $9.99 at eroq (three renders) and $10 at Magic Hour. What our payment adds is length: of the whole-person tools we count as "yes", ours is the only one that states more than 30 seconds in one run, up to 120 seconds for $69. VidGuy also states 2 minutes and sells one-time packs from $10, but its pages disagree on whether a swap needs a plan. For a face only, Magic Hour takes longer clips on a single payment. Our length is not certain: [only 3 of our 8 member runs over 30 seconds finished](https://twistavo.com/scene-recast-quality), and a run that fails gives its credits back. Our own monthly plans also cost less than our single payments for the same credits ($9, $15 and $39 a month).
+No. EaseGen, EZ Character, eroq, Magic Hour and Media.io all start lower. For a 30-second clip, our single payment is $29, against $5 at EZ Character (its page says the length follows your clip, but its length setting stops at 20 seconds), $8.99 at EaseGen at 720p ($4.99 at 480p), $9.99 at eroq (three renders) and $10 at Magic Hour. What our payment adds is length: of the whole-person tools we count as "yes", only two state more than 30 seconds in one run. Magic Hour goes up to 60 seconds, by [API](https://docs.magichour.ai/tools/video/character-replace.md) with Wan Animate, for $10 at 480p. Ours goes up to 120 seconds, on a website, for $69. VidGuy also states 2 minutes and sells one-time packs from $10, but its pages disagree on whether a swap needs a plan. For a face only, Magic Hour takes longer clips on a single payment. Our length is not certain: [only 3 of our 8 member runs over 30 seconds finished](https://twistavo.com/scene-recast-quality), and a run that fails gives its credits back. Our own monthly plans also cost less than our single payments for the same credits ($9, $15 and $39 a month).
 
 ### Which tools replace a person in a video of more than one minute?
 
 Ten of the 19.
 
-- Whole person: Morphic Recast and Viggle Remake (5 minutes), then Revid, VidGuy and Twistavo (2 minutes).
-- A person, without saying whether hair, body and clothes change: Pruna (API, 2 minutes).
+- Whole person: Morphic Recast and Viggle Remake (5 minutes), then Pruna (by API), Revid, VidGuy and Twistavo (2 minutes). Magic Hour Character Swap stops at 60 seconds, by API.
 - Face only: Magic Hour Face Swap (up to 66 minutes at 480p), Remaker (API, under 30 minutes), Akool (up to 15 minutes) and VidMage (5 minutes). These lengths need a paid plan or credits at Magic Hour, Akool and VidMage.
 - eroq takes up to 60 seconds from a link, cut into renders of 10 seconds at most.
 
@@ -84,8 +86,8 @@ On the pages we read, three describe use on a phone: VidMage (face only), Magic 
 - Single payment: seven of the other rows we count as "yes" start below our $19 (see above).
 - Length: Morphic and Viggle take 5 minutes for a whole person; we stop at 2 minutes, and only in Standard 720p. Four face swap tools go from 5 to 66 minutes.
 - Resolution: Pruna, Magic Hour Face Swap, Akool and VidMage (in its Mac app) go up to 4K. We stop at 1080p. VidGuy states 1080p and 2 minutes; our 1080p stops at 88 seconds.
-- People: Viggle shows a Remake example with five characters in one video. We stop at 4.
-- Pasted link: Revid and eroq accept a TikTok, Instagram or YouTube link, Magic Hour Face Swap a YouTube link, and Akool video links. We need the file.
+- People: Morphic Recast takes up to 8 reference photos, and Viggle shows a Remake example with five characters in one video. We stop at 4.
+- Pasted link: Revid and eroq accept a TikTok, Instagram or YouTube link, both Magic Hour tools a YouTube link, and Akool video links. We need the file.
 - Free try: Magic Hour and VidMage let you try without an account, and Akool, EaseGen and EZ Character give a free clip with one. Our video swap has no free try.
 - Watermark: VidMage, Krea and EaseGen say they add none. We put a small mark on downloads until your first purchase.
 
@@ -103,10 +105,10 @@ On the pages we read, three describe use on a phone: VidMage (face only), Magic 
 | Revid Character Swap | no; one-time credit packs start at $49, but a paid plan is needed to download the video |
 | VidGuy Character Swap | not stated clearly; one-time packs start at $10 for 70 credits with "No subscription required", but VidGuy's own articles say a swap needs a paid plan |
 | Twistavo Scene Recast (ours) | yes, $19 for up to 27 s in Standard 720p, $29 for up to 66 s, $69 for up to 120 s; credits do not expire |
+| Magic Hour Character Swap | yes, from $10 in the US for 4,000 credits that never expire: about 41 s at 720p with MiniMax H3, in clips of up to 30 s |
 | Krea Video Swap | no; one-time packs exist, but Video Swap needs a paid plan |
 | Artificial Studio Character Replace | no; credit packs are sold while you have an active subscription |
 | EaseGen Character Swap | yes, from $4.99 for 300 credits valid 12 months: about 17 s at 720p or 33 s at 480p |
-| Magic Hour Character Swap | yes, from $10 in the US for 4,000 credits that never expire: about 41 s at 720p with MiniMax H3, in clips of up to 30 s |
 | Topview Body Swap | not stated; credit packs start at $12 for 25 credits ($8 in the Holiday Sale read on 2026-12-31), valid 24 months, without saying whether they work without a plan. The $180 Holiday Sale offer is 12 months of Plus paid at once |
 | Coura AI Character Swap | not stated; the page shows monthly plans only, from $9.90 |
 | eroq Replace Pro | yes, from $9.99 for 1,000 credits that do not expire: about 32 s at 768p, in renders of up to 10 s |
@@ -122,17 +124,17 @@ Seconds after "about" are our own division of the credits in the pack by the cre
 | [Magic Hour Face Swap Video](https://magichour.ai/products/face-swap/video) | 66 min at 480p, 55 min at 720p, 47 min at 1080p (paid) | up to 3 without an account, more when signed in | face only | 480p free; up to 4K paid | kept |
 | [Remaker Face Swap Video (API)](https://remaker.ai/docs/api/face-swap-video/) | under 30 min, under 500 MB | not stated | face only | not stated | not stated |
 | [Akool Face Swap](https://akool.com/apps/face-swap) | 30 s free; 5 min Starter and Pro; 10 min Pro Max; 15 min Business | not stated | face only | 720p free; up to 4K | not stated |
-| [Morphic Recast](https://morphic.com/resources/how-to/recast-long-videos) | 5 min | several, no number given | whole person; the clothes in the video stay unless asked | not stated | kept |
+| [Morphic Recast](https://morphic.com/resources/how-to/recast-long-videos) | 5 min | 1 to 8 reference photos | whole person; the clothes in the video stay unless asked | not stated | kept |
 | [Viggle Remake](https://viggle.ai/tools/character-swap) | 5 min | several, no limit given; one example shows five characters | whole person | 720p | kept |
 | [VidMage Video Face Swap](https://vidmage.ai/video-face-swap) | 15 s free; 5 min paid | up to 4 | face only | up to 4K in the Mac app | not stated |
-| [Pruna P-Video 2 Pro Replace (API)](https://www.pruna.ai/p-video-2-pro-replace) | 2 min | up to 2 | not stated | 480p to 4K (upscaled above 768p) | kept |
+| [Pruna P-Video 2 Pro Replace (API)](https://www.pruna.ai/p-video-2-pro-replace) | 2 min | up to 2 | whole person | 480p to 4K (upscaled above 768p) | kept |
 | [Revid Character Swap](https://www.revid.ai/tools/character-swap) | 2 min | up to 4 | whole person | not stated | kept |
 | [VidGuy Character Swap](https://www.vidguy.ai/character-swap) | 2 min | 1 character image for your own video | whole person | 720p or 1080p | kept by default |
 | [Twistavo Scene Recast (ours)](https://twistavo.com/scene-recast-user-guide) | 2 min in Standard 720p, shorter in other qualities | up to 4 | whole person | 480p to 1080p | kept |
+| [Magic Hour Character Swap](https://magichour.ai/products/character-replace) | 3 s without an account; up to 10 s on a Basic account; 30 s paid; up to 60 s by API with Wan Animate | 1 in the free preview; up to 3 with MiniMax H3 | whole person | 480p free; up to 1080p paid | not stated |
 | [Krea Video Swap](https://www.krea.ai/apps/video-face-swap) | 30 s | up to 4 | face or whole person | up to 1080p | kept |
 | [Artificial Studio Character Replace](https://www.artificialstudio.ai/create/character-replace-video) | 30 s | up to 4 with MiniMax H3 Max Recast; 1 with its other models | whole person | up to 1080p with MiniMax H3 Max Recast | kept with three of its five models |
 | [EaseGen Character Swap](https://easegen.ai/ai-character-swap-video) | 30 s | 1 | whole person | 480p, 580p, 720p | kept |
-| [Magic Hour Character Swap](https://magichour.ai/products/character-replace) | 3 s without an account; up to 10 s on a Basic account; 30 s paid | 1 in the free preview; up to 3 with MiniMax H3 | whole person | 480p free; up to 1080p paid | not stated |
 | [Topview Body Swap](https://www.topview.ai/video-character-swap) | 30 s | not stated | whole person | not stated | not stated |
 | [Coura AI Character Swap](https://coura.ai/ai-character-swap) | 15 s | 1 | whole person | not stated | not stated |
 | [eroq Replace Pro](https://eroq.ai/tools/ai-character-swap) | 10 s a render; up to 60 s from a link, cut into parts | up to 4 | whole person | 768p or 1080p | kept |
@@ -155,10 +157,10 @@ Magic Hour Face Swap: its product page gives the 66, 55 and 47 minute limits abo
 | Revid Character Swap | not stated | not stated | not stated | not stated | MP4, MOV | yes, YouTube, TikTok, Instagram | not stated |
 | VidGuy Character Swap | not stated | not stated | not stated | not stated | MP4, MOV, WebM, MKV, up to 2 GB | not stated | no |
 | Twistavo Scene Recast (ours) | no | yes, in the browser | yes | small mark until the first purchase | MP4, MOV | no | no |
+| Magic Hour Character Swap | no | yes, in the full editor | no for the free preview | possible on free results; none on paid | not stated | yes, YouTube | first 3 s at 480p, 3 previews a day (shared with Motion Control) |
 | Krea Video Swap | not stated | not stated | yes, on a paid plan | none | MP4, MOV, WebM, OGG | not stated | no |
 | Artificial Studio Character Replace | not stated | not stated | not stated | not stated | not stated | not stated | free account with daily credits; the page says most first swaps run on the paid Starter plan |
 | EaseGen Character Swap | no | not stated | yes | none | MP4, MOV, MKV | not stated | 2 s at 480p |
-| Magic Hour Character Swap | no | yes, in the full editor | no for the free preview | possible on free results; none on paid | not stated | not stated | first 3 s at 480p, 3 previews a day (shared with Motion Control) |
 | Topview Body Swap | no | not stated | not stated | not stated | MP4, MOV | not stated | starter credits |
 | Coura AI Character Swap | not stated | not stated | not stated | not stated | MP4, MOV | not stated | not stated |
 | eroq Replace Pro | not stated | Android app on Google Play; iPhone app coming soon; phone browser not stated | not stated | not stated | not stated | yes, TikTok, Instagram Reel, YouTube Short | 40 credits, enough for the character picture, not for a render |
@@ -282,7 +284,7 @@ The plan files (`plans.*`, `tools.csv`) are generated from the records behind tw
 | `price_1s_usd` | Rate for one second on the cheapest purchase, to a tenth of a cent |
 | `price_10s_usd`, `price_60s_usd` | Price of the clip on the purchase named in `plan_used_10s` and `plan_used_60s` |
 | `clips_for_60s` | Number of parts needed for 60 seconds. Empty when the longest clip is not stated |
-| `people_per_scene` | Most people replaced in one run at this price |
+| `people_per_scene` | Most people replaced in one run with this model. The prices are for one person; the note says when the price for more is not stated |
 | `shortest_clip_s`, `longest_clip_s` | Limits in seconds for one clip |
 | `original_sound` | Whether the sound of your video is kept |
 | `official_url`, `price_url` | Official pages the facts and the prices come from |
@@ -294,7 +296,7 @@ The plan files (`plans.*`, `tools.csv`) are generated from the records behind tw
 | Column | Meaning |
 |---|---|
 | `tool` | Tool name |
-| `longest_clip_s` | Longest clip in seconds, on the best plan. For eroq, one render |
+| `longest_clip_s` | Longest clip in seconds, on the best plan or by API. For eroq, one render |
 | `longest_clip` | Longest clip as stated, with its condition |
 | `people_per_clip` | Most people replaced in one run |
 | `output_resolution` | Size of the finished video |
@@ -371,7 +373,7 @@ Rule for `entry_*`: a one-time purchase above 0 comes first (the cheapest, in th
 
 ### 2026-12-31: Corrections to the limits table
 
-We checked the table again on the official pages. Several cells were wrong, incomplete or badly supported, some of them to the disadvantage of other tools.
+We checked the table again on the official pages. Several cells were wrong, incomplete or badly supported, most of them to the disadvantage of other tools.
 
 - Magic Hour Character Swap: up to 3 people with MiniMax H3 (we said 1), up to 10 seconds on a Basic account, 3 free previews a day, and its full editor works on a phone (we said "not stated").
 - eroq: an Android app, with the iPhone app marked "coming soon" (we said iPhone and Android).
@@ -383,11 +385,21 @@ We checked the table again on the official pages. Several cells were wrong, inco
 - The text now counts Magic Hour among the tools that describe use on a phone, and says that other tools beat ours on 4K output and on the number of people shown.
 - Weak or missing quotes were replaced, including the one behind our own "account needed" cell.
 
+### 2026-12-31: Second reading of the price table and of the limits table
+
+Someone who did not write the tables read every price page again. All the errors found were to the disadvantage of other tools.
+
+- Pruna, price: its cheaper model, P-Video-Replace, costs $0.03 a second at 720p and takes up to 3 people. We gave only the newer one, at $0.10.
+- Pruna, limits: it replaces the whole person. Its documentation says "The whole person can change, outfit included". Our correction of the same day, which put "not stated", was wrong.
+- Magic Hour Character Swap: up to 60 seconds in one run by API with Wan Animate (we said 30), up to 3 people in the price table (we said 1), and a YouTube link can be pasted (we said "not stated"). We no longer say that our single payment is the only one that goes past 30 seconds.
+- Viggle: new row for Mix V5, about $0.50 for 10 seconds on the website.
+- Morphic Recast: 1 to 8 reference photos (we said that it gave no number).
+
 ### 2026-12-31: Corrections to the price table
 
 - Viggle: its API has a fixed rate for Remake, from $0.02 a second. We said that Viggle published none. New row in `replace-person-in-video.csv`.
 - Magic Hour, 60 seconds: $9.12 on its $19 monthly plan. We gave $14.40, on two $10 packs, and had missed that plan.
-- README: the titles are the questions they answer. The figures of the limits table do not change.
+- README: the titles are the questions they answer.
 
 ### 2026-12-30
 
