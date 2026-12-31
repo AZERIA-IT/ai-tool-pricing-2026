@@ -38,6 +38,76 @@ Ten tools that put another person into a video you already have, for one person 
 
 Data: [`data/replace-person-in-video.csv`](data/replace-person-in-video.csv), with the pricing page, the shortest clip and a note for each tool. How we read and date prices: [our method](https://twistavo.com/how-we-check-prices).
 
+## Replace a person in a filmed video: the limits 18 tools publish
+
+Twistavo publishes this table and is one of the 18 tools in it. Every filled cell was read on the tool's official page on 2026-12-31. "Not stated" means we did not find it on the pages we read; it does not mean "no". We read what each tool says and did not test it.
+
+**Which tools take more than one minute?** Nine of the 18.
+
+- Whole person: Morphic Recast and Viggle Remake (5 minutes), then Pruna (API), Revid and Twistavo (2 minutes).
+- Face only: Magic Hour Face Swap (up to 66 minutes at 480p), Remaker (API, under 30 minutes), Akool (up to 15 minutes) and VidMage (5 minutes). These lengths need a paid plan or credits at Magic Hour, Akool and VidMage.
+- eroq takes up to 60 seconds from a link, cut into renders of 10 seconds at most.
+
+**Which work on a phone without installing an app?** Two say so in words: VidMage (face only) and Twistavo (whole person), both in the phone's browser.
+
+- Magic Hour (both tools) and Akool say they run in the browser with nothing to install, but the pages we read do not mention phones.
+- eroq says its studio works on iPhone and Android, without saying whether that is an app.
+
+**Where other tools do better than Twistavo**
+
+- Length: Morphic and Viggle take 5 minutes for a whole person; we stop at 2 minutes, and only in Standard 720p. Four face swap tools go from 5 to 66 minutes.
+- Pasted link: Revid and eroq accept a TikTok, Instagram or YouTube link, Magic Hour Face Swap a YouTube link, and Akool video links. We need the file.
+- Free try: Magic Hour and VidMage let you try without an account, and Akool, EaseGen and EZ Character give a free clip with one. Our video swap has no free try.
+- Watermark: VidMage, Krea and EaseGen say they add none. We put a small mark on downloads until your first purchase.
+
+### Length, people, picture and sound
+
+| Tool | Longest clip | People | Replaces | Output size | Original sound |
+|---|---|---|---|---|---|
+| [Magic Hour Face Swap Video](https://magichour.ai/products/face-swap/video) | 66 min at 480p, 55 min at 720p, 47 min at 1080p (paid) | up to 3 without an account, more when signed in | face only | 480p free; up to 4K paid | kept |
+| [Remaker Face Swap Video (API)](https://remaker.ai/docs/api/face-swap-video/) | under 30 min, under 500 MB | not stated | face only | not stated | not stated |
+| [Akool Face Swap](https://akool.com/apps/face-swap) | 30 s free; 5 min Starter and Pro; 10 min Pro Max; 15 min Business | not stated | face only | 720p free; up to 4K | not stated |
+| [Morphic Recast](https://morphic.com/resources/how-to/recast-long-videos) | 5 min | several, no number given | whole person | not stated | kept |
+| [Viggle Remake](https://viggle.ai/tools/character-swap) | 5 min | several, no number given | whole person | 720p | kept |
+| [VidMage Video Face Swap](https://vidmage.ai/video-face-swap) | 15 s free; 5 min paid | up to 4 | face only | up to 4K in the Mac app | not stated |
+| [Pruna P-Video 2 Pro Replace (API)](https://www.pruna.ai/p-video-2-pro-replace) | 2 min | up to 2 | whole person | 480p to 4K (upscaled above 768p) | kept |
+| [Revid Character Swap](https://www.revid.ai/tools/character-swap) | 2 min | up to 4 | whole person | not stated | kept |
+| [Twistavo Scene Recast (ours)](https://twistavo.com/scene-recast-user-guide) | 2 min in Standard 720p, shorter in other qualities | up to 4 | whole person | 480p to 1080p | kept |
+| [Krea Video Swap](https://www.krea.ai/apps/video-face-swap) | 30 s | up to 4 | face or whole person | up to 1080p | kept |
+| [Artificial Studio Character Replace](https://www.artificialstudio.ai/create/character-replace-video) | 30 s | up to 4 | whole person | up to 1080p | kept with three of its five models |
+| [EaseGen Character Swap](https://easegen.ai/ai-character-swap-video) | 30 s | 1 | whole person | 480p, 580p, 720p | kept |
+| [Magic Hour Character Swap](https://magichour.ai/products/character-replace) | 3 s free; 30 s paid | 1 | whole person | 480p free; up to 1080p paid | not stated |
+| [Topview Body Swap](https://www.topview.ai/video-character-swap) | 30 s | not stated | whole person | not stated | not stated |
+| [Coura AI Character Swap](https://coura.ai/ai-character-swap) | 15 s | 1 | whole person | not stated | not stated |
+| [eroq Replace Pro](https://eroq.ai/tools/ai-character-swap) | 10 s a render; up to 60 s from a link, cut into parts | up to 4 | whole person | 768p or 1080p | kept |
+| [Media.io AI Character Swap](https://www.media.io/ai/ai-tools/ai-character-swap/ai-body-swap-video) | 10 s | not stated | whole person | not stated | not stated |
+| [EZ Character](https://ezcharacter.com/character-swap) | not stated | up to 3 | whole person | 720p or 1080p | kept by default |
+
+### Access, watermark, formats and free try
+
+| Tool | App to install | Says it works on a phone | Account | Watermark | Video formats | Pasted link | Free try |
+|---|---|---|---|---|---|---|---|
+| Magic Hour Face Swap Video | no | not stated | no for the free preview | on free previews; none on paid | MP4, M4V, MOV, WebM | yes, YouTube, after sign-in | first 10 s, 3 swaps a day |
+| Remaker Face Swap Video (API) | not stated | not stated | not stated | not stated | not stated | yes, address of a video file | not stated |
+| Akool Face Swap | no | not stated | yes | on the free plan; none on paid | MP4, MOV, AVI, MKV, WebM | yes | videos up to 30 s |
+| Morphic Recast | not stated | not stated | yes, on a paid plan | not stated | not stated | not stated | no |
+| Viggle Remake | not stated | not stated | yes, on a paid plan | none on paid plans | not stated | not stated | not for Remake; daily credits in Mix (clips of 5 to 15 s), with a watermark |
+| VidMage Video Face Swap | no; a Mac app is offered for 4K and longer files | yes, in the browser | no for the free plan | none | MP4, MOV, M4V | not stated | 20 s a day |
+| Pruna P-Video 2 Pro Replace (API) | not stated | not stated | yes, an API key | not stated | MP4, MOV, WebM | yes, address of a video file | not stated |
+| Revid Character Swap | not stated | not stated | not stated | not stated | MP4, MOV | yes, YouTube, TikTok, Instagram | not stated |
+| Twistavo Scene Recast (ours) | no | yes, in the browser | yes | small mark until the first purchase | MP4, MOV | no | no |
+| Krea Video Swap | not stated | not stated | yes, on a paid plan | none | MP4, MOV, WebM, OGG | not stated | no |
+| Artificial Studio Character Replace | not stated | not stated | not stated | not stated | not stated | not stated | free account with daily credits |
+| EaseGen Character Swap | no | not stated | yes | none | MP4, MOV, MKV | not stated | 2 s at 480p |
+| Magic Hour Character Swap | no | not stated | no for the free preview | possible on free results; none on paid | not stated | not stated | first 3 s at 480p |
+| Topview Body Swap | no | not stated | not stated | not stated | MP4, MOV | not stated | starter credits |
+| Coura AI Character Swap | not stated | not stated | not stated | not stated | MP4, MOV | not stated | not stated |
+| eroq Replace Pro | not stated | yes, iPhone and Android; browser or app not stated | not stated | not stated | not stated | yes, TikTok, Instagram Reel, YouTube Short | 40 credits, enough for the character picture, not for a render |
+| Media.io AI Character Swap | not stated | not stated | not stated | none on paid plans | MP4, MOV | not stated | free credits |
+| EZ Character | not stated | not stated | yes | none on paid plans | MP4, up to 32 MB | not stated | one clip up to 5 s at 720p |
+
+Data: [`data/replace-person-limits.csv`](data/replace-person-limits.csv). The exact words, page address and reading date behind each filled cell are in [`data/replace-person-limits-sources.csv`](data/replace-person-limits-sources.csv).
+
 ## Plan prices of AI creative tools
 
 Public list prices of AI creative tools, read on each vendor's own pricing page on the date shown. Promotional prices excluded.
@@ -56,6 +126,8 @@ Public list prices of AI creative tools, read on each vendor's own pricing page 
 - `data/plans.csv` and `data/plans.json`: one row per plan that has a price.
 - `data/tools.csv`: one row per tool.
 - `data/replace-person-in-video.csv`: one row per tool that replaces a person in a video, with the price for 1, 10 and 60 seconds.
+- `data/replace-person-limits.csv`: one row per tool that replaces a person in a video, with the limits it publishes.
+- `data/replace-person-limits-sources.csv`: one row per filled cell of that table, with the exact words and the page.
 - `LICENSE`: full text of CC BY 4.0.
 
 The plan files (`plans.*`, `tools.csv`) are generated from the records behind twistavo.com/ai-tool-pricing by `scripts/seo/export-tool-pricing-dataset.mjs` in the Twistavo code base. No value is typed by hand.
@@ -91,6 +163,28 @@ The plan files (`plans.*`, `tools.csv`) are generated from the records behind tw
 | `official_url`, `price_url` | Official pages the facts and the prices come from |
 | `read_on` | Date the pages were read (YYYY-MM-DD) |
 | `note` | Condition that changes the price |
+
+## Columns: replace-person-limits.csv
+
+| Column | Meaning |
+|---|---|
+| `tool` | Tool name |
+| `longest_clip_s` | Longest clip in seconds, on the best plan. For eroq, one render |
+| `longest_clip` | Longest clip as stated, with its condition |
+| `people_per_clip` | Most people replaced in one run |
+| `output_resolution` | Size of the finished video |
+| `original_sound` | Whether the sound of your video is kept |
+| `what_is_replaced` | Face only or whole person |
+| `app_to_install` | Whether something has to be installed |
+| `works_on_a_phone` | What the page says about phones |
+| `account_needed` | Whether an account is needed |
+| `watermark` | Whether a mark is added to the result |
+| `video_formats` | Video files accepted |
+| `pasted_link` | Whether a link can replace the file |
+| `free_try` | What can be tried without paying |
+| `official_url`, `read_on` | Main official page and reading date (YYYY-MM-DD) |
+
+`replace-person-limits-sources.csv` has `tool`, `field` (a column above), `value`, `exact_words`, `source_url` and `read_on`.
 
 ## Columns: tools.csv
 
