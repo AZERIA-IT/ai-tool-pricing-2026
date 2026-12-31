@@ -154,6 +154,71 @@ Magic Hour Face Swap: its product page gives the 66, 55 and 47 minute limits abo
 
 Data: [`data/replace-person-limits.csv`](data/replace-person-limits.csv). The exact words, page address and reading date behind each filled cell are in [`data/replace-person-limits-sources.csv`](data/replace-person-limits-sources.csv).
 
+## Which AI video limits changed recently?
+
+These two limits changed last: at Higgsfield, the longest clip in the FLUX.3 Upscaler went from 20 seconds to 60 seconds on December 21, 2026; at Kling, the longest single generation with the newest model went from 30 seconds (Kling 4.0) to 45 seconds (Kling 4.5 Preview) on December 14, 2026.
+
+Twistavo publishes this log and is an AI video tool itself, in competition with some of these. Since October 1, 2026 we have logged 9 changed limits, 7 changed prices and 3 withdrawn models or model families, last checked on December 31, 2026. This is not every change on the market, only those we could prove on the maker's own pages or on archive copies of them. Magic Hour has 10 of the 19 rows because it publishes a detailed changelog; a maker without one can change as often and not appear here.
+
+**How long can one Kling, Runway or Viggle video be now?**
+
+The length of one video in one run, as each maker states it. A tool that changes a video you filmed counts the length of your clip.
+
+- Kling: [3 to 45 seconds with Kling 4.5 Preview](https://kling.ai/feature/kling-4-5-preview) (a new video from text or images); [3 to 30 seconds with Kling 4.0](https://kling.ai/quickstart/kling-4-model-user-guide) (a new video). Read on December 31, 2026.
+- Runway: [2 to 10 seconds with Gen-4.5](https://docs.dev.runwayml.com/api/) (a new video, through the API); [up to 30 seconds with Aleph 2.0](https://runway.com/product/aleph-2) (changing a video you filmed); [3 to 45 seconds with Kling 4.5](https://docs.dev.runwayml.com/guides/models/) (a new video with Kling's model, through Runway's API). Read on December 31, 2026.
+- Viggle: [5 seconds to 5 minutes with Viggle Remake](https://viggle.ai/models/viggle-remake) (changing a video you filmed). Read on December 31, 2026.
+- Higgsfield: [4 to 30 seconds with Genjutsu](https://higgsfield.ai/genjutsu) (changing a video you filmed). Read on December 31, 2026.
+- Krea: [4 to 30 seconds with Video Swap](https://www.krea.ai/apps/video-face-swap) (changing a video you filmed). Read on December 31, 2026.
+- Magic Hour: [3 to 30 seconds with Character Swap with Kling 4.0](https://magichour.ai/products/character-replace) (changing a video you filmed, after a payment). Read on December 31, 2026.
+
+**The changed limits, newest first**
+
+- Higgsfield, longest clip in the FLUX.3 Upscaler: 20 seconds, then 60 seconds on December 21, 2026.
+- Kling, longest single generation with the newest model: 15 seconds (Kling 3.0), then 30 seconds (Kling 4.0) on October 15, 2026, then 45 seconds (Kling 4.5 Preview) on December 14, 2026.
+- Krea, time to turn a Seedance 2.5 draft into a full video: 7 days, then 14 days on December 4, 2026.
+- Magic Hour, longest Talking Photo clip with MiniMax H3: 15 seconds, then 30 seconds at 480p, 20 seconds at 720p on November 19, 2026, then 50 seconds at 480p, 40 seconds at 720p, 30 seconds at 1080p on November 24, 2026.
+- Higgsfield, highest output size of Seedance 2.5: 1080p, then 4K (not in the US) on November 11, 2026.
+- Magic Hour, longest clip in the AI Music Video Generator: 5 minutes, then 6 minutes on October 23, 2026.
+- Magic Hour, longest clip in Video Colorizer: 45 seconds, then 5 minutes on October 17, 2026.
+
+**Every logged change, with its date and its source**
+
+Changed limits, prices and models of AI video tools, newest first
+
+| Date | Tool | What changed | Before | After | Source | Dated by |
+| --- | --- | --- | --- | --- | --- | --- |
+| December 21, 2026 | Higgsfield | Longest clip in the FLUX.3 Upscaler | 20 seconds | 60 seconds | [Higgsfield page, read December 31, 2026](https://higgsfield.ai/creator-hub/changelog/2026-12) | the maker |
+| December 14, 2026 | Kling | Longest single generation with the newest model | 30 seconds (Kling 4.0) | 45 seconds (Kling 4.5 Preview) | [Kling page, read December 31, 2026](https://kling.ai/feature/kling-4-5-preview), [page with the old value](https://kling.ai/quickstart/kling-4-model-user-guide), [archive copy](https://web.archive.org/web/20261229203710/https://kling.ai/feature/kling-4-5-preview) | the maker |
+| December 5, 2026 | Captions | Max plan, monthly | $24.99 | $29.99 | [Captions page, read December 31, 2026](https://www.captions.ai/pricing), [page with the old value](https://web.archive.org/web/20261127070842/https://captions.ai/pricing), [archive copy](https://web.archive.org/web/20261217111806/https://captions.ai/pricing) | us, after November 28, 2026 |
+| December 4, 2026 | Magic Hour | Seedance 2.5, five seconds at 720p without a video reference | 1,680 credits | 1,440 credits | [Magic Hour page, read December 31, 2026](https://magichour.ai/changelog/2026/12#seedance-25-now-costs-143-fewer-credits-525) | the maker |
+| December 4, 2026 | Krea | Time to turn a Seedance 2.5 draft into a full video | 7 days | 14 days | [Krea page, read December 31, 2026](https://www.krea.ai/docs/changelog), [archive copy](https://web.archive.org/web/20261209110314/https://www.krea.ai/docs/changelog) | the maker |
+| December 2, 2026 | Magic Hour | Creator plan billed yearly, in US dollars | $15 a month with 180,000 credits | $12 a month with 144,000 credits | [Magic Hour page, read December 31, 2026](https://magichour.ai/pricing), [page with the old value](https://web.archive.org/web/20261128091819/https://magichour.ai/pricing), [archive copy](https://web.archive.org/web/20261202223549/https://magichour.ai/pricing) | archive copies, after November 28, 2026 |
+| November 28, 2026 | Magic Hour | Kling 2.6 at 1080p | 72 credits per second | 48 credits per second | [Magic Hour page, read December 31, 2026](https://magichour.ai/changelog/2026/11#kling-26-now-costs-less-at-1080p-512) | the maker |
+| November 24, 2026 | Magic Hour | Longest Talking Photo clip with MiniMax H3 | 30 seconds at 480p, 20 seconds at 720p | 50 seconds at 480p, 40 seconds at 720p, 30 seconds at 1080p | [Magic Hour page, read December 31, 2026](https://magichour.ai/changelog/2026/11#make-minimax-h3-talking-photos-up-to-50-seconds-499), [archive copy](https://web.archive.org/web/20261126212202/https://magichour.ai/changelog) | the maker |
+| November 19, 2026 | Magic Hour | Longest Talking Photo clip with MiniMax H3 | 15 seconds | 30 seconds at 480p, 20 seconds at 720p | [Magic Hour page, read December 31, 2026](https://magichour.ai/changelog/2026/11#make-longer-talking-photo-clips-with-minimax-h3-489), [archive copy](https://web.archive.org/web/20261126212202/https://magichour.ai/changelog) | the maker |
+| November 17, 2026 | Magic Hour | Character Replace at 480p with MiniMax H3, five seconds, Free plan, in the dashboard | 240 credits | 180 credits | [Magic Hour page, read December 31, 2026](https://magichour.ai/changelog/2026/11#higher-credit-rates-for-h3-character-replace-and-animate-455), [archive copy](https://web.archive.org/web/20261126212202/https://magichour.ai/changelog) | the maker |
+| November 11, 2026 | Higgsfield | Highest output size of Seedance 2.5 | 1080p | 4K (not in the US) | [Higgsfield page, read December 31, 2026](https://higgsfield.ai/creator-hub/changelog/2026-11), [archive copy](https://web.archive.org/web/20261207103604/https://higgsfield.ai/creator-hub/changelog) | the maker |
+| November 10, 2026 | Krea | Ray 2 video model | available | retired | [Krea page, read December 31, 2026](https://www.krea.ai/docs/changelog), [archive copy](https://web.archive.org/web/20261209110314/https://www.krea.ai/docs/changelog) | the maker |
+| November 5, 2026 | Magic Hour | Character Replace with MiniMax H3, per second | 24 credits at 480p, 48 at 720p, 72 at 1080p | 48 credits at 480p, 96 at 720p, 144 at 1080p | [Magic Hour page, read December 31, 2026](https://magichour.ai/changelog/2026/11#higher-credit-rates-for-h3-character-replace-and-animate-455), [archive copy](https://web.archive.org/web/20261126212202/https://magichour.ai/changelog) | the maker |
+| October 24, 2026 | Krea | Veo 3 and Veo 3 Fast video models | available | removed | [Krea page, read December 31, 2026](https://www.krea.ai/docs/changelog), [archive copy](https://web.archive.org/web/20261209110314/https://www.krea.ai/docs/changelog) | the maker |
+| October 23, 2026 | Magic Hour | Longest clip in the AI Music Video Generator | 5 minutes | 6 minutes | [Magic Hour page, read December 31, 2026](https://magichour.ai/changelog/2026/10#create-longer-music-videos-and-scenes-439) | the maker |
+| October 22, 2026 | Google Veo | Veo 3.1 preview models in the Gemini API | available | shut down | [Google Veo page, read December 9, 2026](https://aistudio.google.com/docs/veo.md) | the maker |
+| October 19, 2026 | Magic Hour | Video Expander, per second | 24 credits at every size | 24 credits at 480p, 48 at 720p, 72 at 1080p | [Magic Hour page, read December 31, 2026](https://magichour.ai/changelog/2026/10#video-expander-pricing-now-follows-output-resolution-433) | the maker |
+| October 17, 2026 | Magic Hour | Longest clip in Video Colorizer | 45 seconds | 5 minutes | [Magic Hour page, read December 31, 2026](https://magichour.ai/changelog/2026/10#colorize-videos-up-to-five-minutes-435) | the maker |
+| October 15, 2026 | Kling | Longest single generation with the newest model | 15 seconds (Kling 3.0) | 30 seconds (Kling 4.0) | [Kling page, read December 31, 2026](https://kling.ai/quickstart/kling-4-model-user-guide), [page with the old value](https://kling.ai/quickstart/klingai-video-3-model-user-guide), [archive copy](https://web.archive.org/web/20261223141422/https://kling.ai/quickstart/kling-4-model-user-guide) | the maker |
+
+**How to read the dates, and what is not in the log**
+
+- "The maker" means the date is written on the maker's own page. "Us" means the maker gave no date: we read the old value on the day shown, and the new one on the date of the row. "Archive copies" means the same, with two captures of the Internet Archive instead of our reads. In both cases the change happened in between.
+- We opened every linked archive copy on December 31, 2026, and found the logged words in it.
+- The end of a sale is not logged when the normal price stayed the same.
+- Sora closed before this log starts: OpenAI ended the app on April 26, 2026 and the API on September 24, 2026.
+- Viggle Remake already took clips of up to 5 minutes at our first read of its page, on November 26, 2026. We hold no official page with another value, so no change is logged.
+- Runway Aleph 2.0 has no change in the log: 140 credits for 5 seconds at our reads of October 27 and December 31, 2026, and clips up to 30 seconds at our reads of November 27 and December 31, 2026.
+- Our own changes at Twistavo are not in the log.
+
+Data: [`data/limit-changes.csv`](data/limit-changes.csv) and [`data/limit-changes.json`](data/limit-changes.json), with the exact words of each page. Found a change we missed? Open an issue with the address of the official page.
+
 ## Plan prices of AI creative tools
 
 Public list prices of AI creative tools, read on each vendor's own pricing page on the date shown. Promotional prices excluded.
@@ -174,6 +239,7 @@ Public list prices of AI creative tools, read on each vendor's own pricing page 
 - `data/replace-person-in-video.csv`: one row per tool that replaces a person in a video, with the price for 1, 10 and 60 seconds.
 - `data/replace-person-limits.csv`: one row per tool that replaces a person in a video, with the limits it publishes.
 - `data/replace-person-limits-sources.csv`: the exact words and the page behind each filled cell of that table. A cell that rests on two or three sentences has one row per sentence.
+- `data/limit-changes.csv` and `data/limit-changes.json`: one row per dated change of a limit, a price or a model since 2026-10-01.
 - `LICENSE`: full text of CC BY 4.0.
 
 The plan files (`plans.*`, `tools.csv`) are generated from the records behind twistavo.com/ai-tool-pricing by `scripts/seo/export-tool-pricing-dataset.mjs` in the Twistavo code base. No value is typed by hand.
@@ -233,6 +299,21 @@ The plan files (`plans.*`, `tools.csv`) are generated from the records behind tw
 
 `replace-person-limits-sources.csv` has `tool`, `field` (a column above), `value`, `exact_words`, `source_url` and `read_on`.
 
+## Columns: limit-changes.csv
+
+| Column | Meaning |
+|---|---|
+| `date` | Day of the change (YYYY-MM-DD) |
+| `date_basis` | `official`: the maker's page gives the day. `read by us`: the maker gives none, and `date` is the day we first read the new value. `archive copies`: the same, and `date` is the day of the first Internet Archive capture we found with the new value |
+| `tool`, `what_changed` | Tool, and the limit, price or model that changed |
+| `kind` | `limit`, `price` or `availability` |
+| `before`, `after` | Old and new value |
+| `exact_words` | Words copied from the source page. `[...]` marks a cut |
+| `source_url`, `read_on` | Page that proves the change, and the day we read it |
+| `previous_source_url`, `previous_read_on` | Page and day of the read with the old value, when it is another read |
+| `archive_url` | Internet Archive capture of the page. We opened each one on 2026-12-31 and found the logged words in it |
+| `note` | Condition or limit of the row |
+
 ## Columns: tools.csv
 
 `tool`, `slug`, `category`, `checked_on`, `source_url` and `page_url` have the same meaning as above.
@@ -262,6 +343,11 @@ Rule for `entry_*`: a one-time purchase above 0 comes first (the cheapest, in th
 5. The `checked_on` date applies to every value in its row. Prices change. Check the vendor page before you rely on a number.
 
 ## Changes
+
+### 2026-12-31: Log of changed limits
+
+- New files `data/limit-changes.csv` and `data/limit-changes.json`: 19 dated changes since 2026-10-01, at Captions, Google Veo, Higgsfield, Kling, Krea and Magic Hour. The JSON file also has `today`: the length of one video each tool states now, with the page and the day of the read.
+- README: "Which AI video limits changed recently?". The other files are unchanged.
 
 ### 2026-12-31: Single payment column and VidGuy
 
