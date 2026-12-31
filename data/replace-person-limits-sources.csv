@@ -11,10 +11,19 @@ Magic Hour Face Swap Video,watermark,on free previews; none on paid,Free video a
 Magic Hour Face Swap Video,video_formats,"MP4, M4V, MOV, WebM","MP4, M4V, MOV, and WEBM.",https://help.magichour.ai/en/articles/12612994-face-swap-video-length-free-daily-limits-supported-files-and-multi-face-options,2026-12-31
 Magic Hour Face Swap Video,pasted_link,"yes, YouTube, after sign-in","After you sign in, you can also paste a YouTube URL in the editor.",https://magichour.ai/products/face-swap/video,2026-12-31
 Magic Hour Face Swap Video,free_try,"first 10 s, 3 swaps a day","Without an account, you get 3 free swaps per day across videos and GIFs.",https://magichour.ai/products/face-swap/video,2026-12-31
+Magic Hour Face Swap Video,single_payment,"yes, from $10 in the US for 4,000 credits that never expire: up to 2 min of video at 720p","Buy once, no subscription. Credits never expire",https://magichour.ai/pricing?section=credit-pack,2026-12-31
+Magic Hour Face Swap Video,single_payment,"yes, from $10 in the US for 4,000 credits that never expire: up to 2 min of video at 720p","Small 4,000",https://magichour.ai/pricing?section=credit-pack,2026-12-31
+Magic Hour Face Swap Video,single_payment,"yes, from $10 in the US for 4,000 credits that never expire: up to 2 min of video at 720p",from a one-time $10 credit pack,https://magichour.ai/products/character-replace,2026-12-31
+Magic Hour Face Swap Video,single_payment,"yes, from $10 in the US for 4,000 credits that never expire: up to 2 min of video at 720p","At 720p, a 30-second clip costs 900 credits and a 1-minute clip costs 1,800 credits.",https://magichour.ai/products/face-swap/video,2026-12-31
 Remaker Face Swap Video (API),longest_clip,"under 30 min, under 500 MB",The video should be less than thirty minutes in length and smaller than 500MB.,https://remaker.ai/docs/api/face-swap-video/,2026-12-31
 Remaker Face Swap Video (API),what_is_replaced,face only,AI Face Swap Video,https://remaker.ai/docs/api/face-swap-video/,2026-12-31
 Remaker Face Swap Video (API),account_needed,"yes, an API key",make sure you have obtained the API key,https://remaker.ai/docs/api/face-swap-video/,2026-12-31
 Remaker Face Swap Video (API),pasted_link,"yes, address of a video file",An accessible video URL.,https://remaker.ai/docs/api/face-swap-video/,2026-12-31
+Remaker Face Swap Video (API),single_payment,"yes, from $5.99 for 200 credits that do not expire, paid by crypto or Telegram; the API uses 2 credits a second","One-time payment, no monthly subscription",https://remaker.ai/pricing/,2026-12-31
+Remaker Face Swap Video (API),single_payment,"yes, from $5.99 for 200 credits that do not expire, paid by crypto or Telegram; the API uses 2 credits a second",200 Credits $5.99,https://remaker.ai/pricing/,2026-12-31
+Remaker Face Swap Video (API),single_payment,"yes, from $5.99 for 200 credits that do not expire, paid by crypto or Telegram; the API uses 2 credits a second",All purchased credits are valid for permanent.,https://remaker.ai/pricing/,2026-12-31
+Remaker Face Swap Video (API),single_payment,"yes, from $5.99 for 200 credits that do not expire, paid by crypto or Telegram; the API uses 2 credits a second",We currently support Crypto and Telegram payments only.,https://remaker.ai/pricing/,2026-12-31
+Remaker Face Swap Video (API),single_payment,"yes, from $5.99 for 200 credits that do not expire, paid by crypto or Telegram; the API uses 2 credits a second",(need 2 credits) credits per second,https://remaker.ai/docs/api/face-swap-video/,2026-12-31
 Akool Face Swap,longest_clip,30 s free; 5 min Starter and Pro; 10 min Pro Max; 15 min Business,Free: up to 30 seconds (150MB). Starter and Pro: up to 5 minutes (300MB). Pro Max: up to 10 minutes (500MB). Business: up to 15 minutes (1GB).,https://akool.com/apps/face-swap,2026-12-31
 Akool Face Swap,output_resolution,720p free; up to 4K,output up to 720p,https://akool.com/apps/face-swap,2026-12-31
 Akool Face Swap,output_resolution,720p free; up to 4K,"Export up to 4K, depending on your target asset.",https://akool.com/apps/face-swap,2026-12-31
@@ -25,6 +34,7 @@ Akool Face Swap,watermark,on the free plan; none on paid,Paid plans: up to 5 min
 Akool Face Swap,video_formats,"MP4, MOV, AVI, MKV, WebM","Videos in MP4, MOV, AVI, MKV or WEBM",https://akool.com/apps/face-swap,2026-12-31
 Akool Face Swap,pasted_link,yes,"You can upload up to 50 files at once, or paste video links.",https://akool.com/apps/face-swap,2026-12-31
 Akool Face Swap,free_try,videos up to 30 s,Free plan: videos up to 30 seconds (150MB).,https://akool.com/apps/face-swap,2026-12-31
+Akool Face Swap,single_payment,"not stated; credit packs are listed inside a paid plan, without saying whether they are sold alone",Buy credit packs and additional concurrent generations,https://akool.com/pricing,2026-12-31
 Morphic Recast,longest_clip,5 min,"Morphic Recast takes a whole video of up to 5 minutes in one pass, cuts and all.",https://morphic.com/resources/how-to/recast-long-videos,2026-12-31
 Morphic Recast,people_per_clip,"several, no number given",Add one photo for each person you replace,https://morphic.com/resources/recast,2026-12-31
 Morphic Recast,original_sound,kept,The recast keeps the original soundtrack.,https://morphic.com/resources/recast/product-demo-video,2026-12-31
@@ -32,6 +42,7 @@ Morphic Recast,what_is_replaced,whole person; the clothes in the video stay unle
 Morphic Recast,what_is_replaced,whole person; the clothes in the video stay unless asked,The clothes in the video stay unless the prompt asks for others or moves the scene,https://morphic.com/resources/recast,2026-12-31
 Morphic Recast,account_needed,"yes, on a paid plan","Running a tool needs a Morphic account on a paid plan, since tools use credits.",https://morphic.com/tools/recast,2026-12-31
 Morphic Recast,free_try,no,"Running a tool needs a Morphic account on a paid plan, since tools use credits.",https://morphic.com/tools/recast,2026-12-31
+Morphic Recast,single_payment,no; credit packs need a plan first,Upgrade to buy,https://morphic.com/pricing,2026-12-31
 Viggle Remake,longest_clip,5 min,Remake takes 5 seconds to 5 minutes,https://viggle.ai/tools/character-swap,2026-12-31
 Viggle Remake,people_per_clip,"several, no limit given; one example shows five characters","Several in Remake, each a different character",https://viggle.ai/tools/character-swap,2026-12-31
 Viggle Remake,people_per_clip,"several, no limit given; one example shows five characters",The first example runs 1:56 with five characters.,https://viggle.ai/tools/character-swap,2026-12-31
@@ -41,6 +52,7 @@ Viggle Remake,what_is_replaced,whole person,It swaps a person in existing footag
 Viggle Remake,account_needed,"yes, on a paid plan",Remake is in every paid plan,https://viggle.ai/tools/character-swap,2026-12-31
 Viggle Remake,watermark,none on paid plans,No watermark,https://viggle.ai/pricing,2026-12-31
 Viggle Remake,free_try,"not for Remake; daily credits in Mix (clips of 5 to 15 s), with a watermark",Free accounts get daily credits; free videos carry a watermark.,https://viggle.ai/tools/character-swap,2026-12-31
+Viggle Remake,single_payment,no; purchased credits only work with a plan,"Purchased credits do not expire, but they can only be used when you are subscribed to a Viggle plan.",https://viggle.ai/pricing,2026-12-31
 VidMage Video Face Swap,longest_clip,15 s free; 5 min paid,Free users can swap up to 15 seconds per clip,https://vidmage.ai/video-face-swap,2026-12-31
 VidMage Video Face Swap,longest_clip,15 s free; 5 min paid,Subscribers can swap up to 300 seconds per clip and 1024MB per file,https://vidmage.ai/video-face-swap,2026-12-31
 VidMage Video Face Swap,people_per_clip,up to 4,VidMage detects and swaps up to four different faces in a single video clip,https://vidmage.ai/video-face-swap,2026-12-31
@@ -52,6 +64,7 @@ VidMage Video Face Swap,account_needed,no for the free plan,with no account need
 VidMage Video Face Swap,watermark,none,"There is no watermark, no logo stamp, and no forced branding.",https://vidmage.ai/video-face-swap,2026-12-31
 VidMage Video Face Swap,video_formats,"MP4, MOV, M4V","VidMage accepts MP4, MOV, and M4V files.",https://vidmage.ai/video-face-swap,2026-12-31
 VidMage Video Face Swap,free_try,20 s a day,The free plan gives you 20 seconds of video per day with no watermark.,https://vidmage.ai/video-face-swap,2026-12-31
+VidMage Video Face Swap,single_payment,no; extra credits are for active subscribers only,Extra credits are only available to active subscribers.,https://vidmage.ai/pricing,2026-12-31
 Pruna P-Video 2 Pro Replace (API),longest_clip,2 min,Replace people in videos up to 2 minutes long,https://www.pruna.ai/p-video-2-pro-replace,2026-12-31
 Pruna P-Video 2 Pro Replace (API),people_per_clip,up to 2,Swap up to two people in a video,https://www.pruna.ai/p-video-2-pro-replace,2026-12-31
 Pruna P-Video 2 Pro Replace (API),output_resolution,480p to 4K (upscaled above 768p),with output resolutions from 480p to 4K,https://www.pruna.ai/p-video-2-pro-replace,2026-12-31
@@ -59,12 +72,24 @@ Pruna P-Video 2 Pro Replace (API),original_sound,kept,"preserving the original s
 Pruna P-Video 2 Pro Replace (API),account_needed,"yes, an API key",apikey: YOUR_API_KEY,https://docs.api.pruna.ai/guides/models/p-video-2-pro-replace,2026-12-31
 Pruna P-Video 2 Pro Replace (API),video_formats,"MP4, MOV, WebM","Source video URL (MP4, MOV or WebM, 1–120 s, up to 8K).",https://docs.api.pruna.ai/guides/models/p-video-2-pro-replace,2026-12-31
 Pruna P-Video 2 Pro Replace (API),pasted_link,"yes, address of a video file","Source video URL (MP4, MOV or WebM, 1–120 s, up to 8K).",https://docs.api.pruna.ai/guides/models/p-video-2-pro-replace,2026-12-31
+Pruna P-Video 2 Pro Replace (API),single_payment,"not stated; billed by the second, from $0.05 at 480p",Prices are per second of output video.,https://www.pruna.ai/p-video-2-pro-replace,2026-12-31
+Pruna P-Video 2 Pro Replace (API),single_payment,"not stated; billed by the second, from $0.05 at 480p",$0.05/s,https://www.pruna.ai/p-video-2-pro-replace,2026-12-31
 Revid Character Swap,longest_clip,2 min,"Up to 2 minutes, cut on the scene changes and re-assembled",https://www.revid.ai/tools/character-swap,2026-12-31
 Revid Character Swap,people_per_clip,up to 4,"Up to 4 people swapped at once, one photo each, left to right",https://www.revid.ai/tools/character-swap,2026-12-31
 Revid Character Swap,original_sound,kept,The original audio is kept,https://www.revid.ai/tools/character-swap,2026-12-31
 Revid Character Swap,what_is_replaced,whole person,the whole person rather than a pasted-on face,https://www.revid.ai/tools/character-swap,2026-12-31
 Revid Character Swap,video_formats,"MP4, MOV",Upload the video whose people you want to replace (MP4 or MOV),https://www.revid.ai/tools/character-swap,2026-12-31
 Revid Character Swap,pasted_link,"yes, YouTube, TikTok, Instagram","paste a YouTube, TikTok or Instagram link",https://www.revid.ai/tools/character-swap,2026-12-31
+Revid Character Swap,single_payment,"no; one-time credit packs start at $49, but a paid plan is needed to download the video","Credit Boost packs are one-time top-ups that do not expire: 1,000 credits for $49",https://www.revid.ai/pricing,2026-12-31
+Revid Character Swap,single_payment,"no; one-time credit packs start at $49, but a paid plan is needed to download the video","You need a paid plan to export, download or publish a video.",https://www.revid.ai/pricing,2026-12-31
+VidGuy Character Swap,longest_clip,2 min,"A video of a person, up to 2 minutes and 2 GB, in MP4, MOV, WebM or MKV.",https://www.vidguy.ai/character-swap,2026-12-31
+VidGuy Character Swap,people_per_clip,1 character image for your own video,Upload a video and one image of your character.,https://www.vidguy.ai/character-swap,2026-12-31
+VidGuy Character Swap,output_resolution,720p or 1080p,You pick 720p or 1080p.,https://www.vidguy.ai/character-swap,2026-12-31
+VidGuy Character Swap,original_sound,kept by default,The original audio stays by default.,https://www.vidguy.ai/character-swap,2026-12-31
+VidGuy Character Swap,what_is_replaced,whole person,It replaces the person with your character and keeps everything else,https://www.vidguy.ai/character-swap,2026-12-31
+VidGuy Character Swap,video_formats,"MP4, MOV, WebM, MKV, up to 2 GB","up to 2 minutes and 2 GB, in MP4, MOV, WebM or MKV",https://www.vidguy.ai/character-swap,2026-12-31
+VidGuy Character Swap,single_payment,"not stated; credit packs start at $10 for 70 credits, without saying whether they work without a plan",Buy a credit pack (from $10 for 70 credits) or move up a plan.,https://www.vidguy.ai/pricing,2026-12-31
+VidGuy Character Swap,single_payment,"not stated; credit packs start at $10 for 70 credits, without saying whether they work without a plan",Need more credits in a busy month? Add a credit pack any time.,https://www.vidguy.ai/pricing,2026-12-31
 Twistavo Scene Recast (ours),longest_clip,"2 min in Standard 720p, shorter in other qualities",4 to 120 seconds,https://twistavo.com/scene-recast-user-guide,2026-12-31
 Twistavo Scene Recast (ours),people_per_clip,up to 4,add one photo for each of up to 4 people,https://twistavo.com/scene-recast-user-guide,2026-12-31
 Twistavo Scene Recast (ours),output_resolution,480p to 1080p,Max 1080p,https://twistavo.com/scene-recast-user-guide,2026-12-31
@@ -77,6 +102,9 @@ Twistavo Scene Recast (ours),watermark,small mark until the first purchase,Downl
 Twistavo Scene Recast (ours),video_formats,"MP4, MOV","MP4 or MOV, up to 200 MB",https://twistavo.com/scene-recast-user-guide,2026-12-31
 Twistavo Scene Recast (ours),pasted_link,no,"The studio has no field for a TikTok, Instagram or YouTube link: it needs the file.",https://twistavo.com/scene-recast-user-guide,2026-12-31
 Twistavo Scene Recast (ours),free_try,no,Videos need a plan or one payment from $19.,https://twistavo.com/scene-recast-user-guide,2026-12-31
+Twistavo Scene Recast (ours),single_payment,"yes, $19 for up to 27 s in Standard 720p, $29 for up to 66 s, $69 for up to 120 s; credits do not expire","one payment of $19 covers a video of up to 27 seconds in Standard 720p, $29 up to 66 seconds and $69 up to 120 seconds, starting from an empty balance.",https://twistavo.com/not-enough-credits,2026-12-31
+Twistavo Scene Recast (ours),single_payment,"yes, $19 for up to 27 s in Standard 720p, $29 for up to 66 s, $69 for up to 120 s; credits do not expire","one payment that covers the video, without a subscription",https://twistavo.com/not-enough-credits,2026-12-31
+Twistavo Scene Recast (ours),single_payment,"yes, $19 for up to 27 s in Standard 720p, $29 for up to 66 s, $69 for up to 120 s; credits do not expire","Credits do not expire, whatever you bought them with.",https://twistavo.com/not-enough-credits,2026-12-31
 Krea Video Swap,longest_clip,30 s,Clips up to 30 seconds,https://www.krea.ai/apps/video-face-swap,2026-12-31
 Krea Video Swap,people_per_clip,up to 4,Swap up to four people in one clip,https://www.krea.ai/apps/video-face-swap,2026-12-31
 Krea Video Swap,output_resolution,up to 1080p,Clips up to 30 seconds · Up to 1080p · Paid plans,https://www.krea.ai/apps/video-face-swap,2026-12-31
@@ -86,6 +114,8 @@ Krea Video Swap,account_needed,"yes, on a paid plan",Clips up to 30 seconds · U
 Krea Video Swap,watermark,none,Krea doesn't add a watermark or logo to Video Swap results,https://www.krea.ai/apps/video-face-swap,2026-12-31
 Krea Video Swap,video_formats,"MP4, MOV, WebM, OGG","Videos in MP4, MOV, WebM, or OGG",https://www.krea.ai/apps/video-face-swap,2026-12-31
 Krea Video Swap,free_try,no,No. Video Swap needs a paid Krea plan,https://www.krea.ai/apps/video-face-swap,2026-12-31
+Krea Video Swap,single_payment,"no; one-time packs exist, but Video Swap needs a paid plan","Video Swap needs a paid Krea plan, starting with Basic",https://www.krea.ai/apps/video-face-swap,2026-12-31
+Krea Video Swap,single_payment,"no; one-time packs exist, but Video Swap needs a paid plan","One-time packs, added to your balance right away",https://www.krea.ai/pricing,2026-12-31
 Artificial Studio Character Replace,longest_clip,30 s,in clips up to 30 seconds,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
 Artificial Studio Character Replace,people_per_clip,up to 4 with MiniMax H3 Max Recast; 1 with its other models,MiniMax H3 Max Recast replaces up to 4 people in the same video.,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
 Artificial Studio Character Replace,people_per_clip,up to 4 with MiniMax H3 Max Recast; 1 with its other models,The other models replace one person per video.,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
@@ -94,6 +124,7 @@ Artificial Studio Character Replace,original_sound,kept with three of its five m
 Artificial Studio Character Replace,what_is_replaced,whole person,"replaces the whole character, including face, hair, build and wardrobe",https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
 Artificial Studio Character Replace,free_try,free account with daily credits; the page says most first swaps run on the paid Starter plan,"You can create an Artificial Studio account for free, with no credit card, and get credits every day",https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
 Artificial Studio Character Replace,free_try,free account with daily credits; the page says most first swaps run on the paid Starter plan,most people run their first swaps on the Starter plan,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
+Artificial Studio Character Replace,single_payment,"not stated; extra credits are listed inside the plans, without saying whether they are sold alone",Buy more credits anytime,https://app.artificialstudio.ai/pricing,2026-12-31
 EaseGen Character Swap,longest_clip,30 s,"MP4, MOV, or MKV, 2–30 seconds (max 10 MB)",https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,people_per_clip,1,showing one unobstructed subject,https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,output_resolution,"480p, 580p, 720p","Select 480p, 580p, or 720p Output",https://easegen.ai/ai-character-swap-video,2026-12-31
@@ -104,6 +135,9 @@ EaseGen Character Swap,account_needed,yes,Sign In to Try Free,https://easegen.ai
 EaseGen Character Swap,watermark,none,Watermark-free MP4 exports across all runs,https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,video_formats,"MP4, MOV, MKV","MP4, MOV, or MKV, 2–30 seconds (max 10 MB)",https://easegen.ai/ai-character-swap-video,2026-12-31
 EaseGen Character Swap,free_try,2 s at 480p,20 sign-up credits cover a 2s 480p test,https://easegen.ai/ai-character-swap-video,2026-12-31
+EaseGen Character Swap,single_payment,"yes, from $4.99 for 300 credits valid 12 months: about 17 s at 720p or 33 s at 480p",One-time credit packs · No subscription required · Credits Valid For 12 Months,https://easegen.ai/pricing,2026-12-31
+EaseGen Character Swap,single_payment,"yes, from $4.99 for 300 credits valid 12 months: about 17 s at 720p or 33 s at 480p",videos $4.99 Buy Credits,https://easegen.ai/pricing,2026-12-31
+EaseGen Character Swap,single_payment,"yes, from $4.99 for 300 credits valid 12 months: about 17 s at 720p or 33 s at 480p",480p (9/s) · 580p (13/s) · 720p (17/s),https://easegen.ai/ai-character-swap-video,2026-12-31
 Magic Hour Character Swap,longest_clip,3 s without an account; up to 10 s on a Basic account; 30 s paid,Try up to 3 seconds of your video at 480p without signing up.,https://magichour.ai/products/character-replace,2026-12-31
 Magic Hour Character Swap,longest_clip,3 s without an account; up to 10 s on a Basic account; 30 s paid,Basic accounts without a web credit pack can use up to 10 seconds.,https://magichour.ai/industry-faq/replace-two-people-in-a-video,2026-12-31
 Magic Hour Character Swap,longest_clip,3 s without an account; up to 10 s on a Basic account; 30 s paid,"With a paid plan or web credit pack, this mode supports up to 30 seconds.",https://magichour.ai/industry-faq/replace-two-people-in-a-video,2026-12-31
@@ -116,15 +150,23 @@ Magic Hour Character Swap,account_needed,no for the free preview,"works in your 
 Magic Hour Character Swap,watermark,possible on free results; none on paid,Free character swap video results may include a watermark.,https://magichour.ai/products/character-replace,2026-12-31
 Magic Hour Character Swap,free_try,"first 3 s at 480p, 3 previews a day (shared with Motion Control)",Try up to 3 seconds of your video at 480p without signing up.,https://magichour.ai/products/character-replace,2026-12-31
 Magic Hour Character Swap,free_try,"first 3 s at 480p, 3 previews a day (shared with Motion Control)",Motion Control and Character Swap share 3 free previews per day on the same network.,https://magichour.ai/products/character-replace,2026-12-31
+Magic Hour Character Swap,single_payment,"yes, from $10 in the US for 4,000 credits that never expire: about 41 s at 720p with MiniMax H3, in clips of up to 30 s","Buy once, no subscription. Credits never expire",https://magichour.ai/pricing?section=credit-pack,2026-12-31
+Magic Hour Character Swap,single_payment,"yes, from $10 in the US for 4,000 credits that never expire: about 41 s at 720p with MiniMax H3, in clips of up to 30 s","Small 4,000",https://magichour.ai/pricing?section=credit-pack,2026-12-31
+Magic Hour Character Swap,single_payment,"yes, from $10 in the US for 4,000 credits that never expire: about 41 s at 720p with MiniMax H3, in clips of up to 30 s","With MiniMax H3 at 720p, a 10-second clip uses 960 credits and a 30-second clip uses 2,880. In the U.S., that's $2.40 or $7.20 from a one-time $10 credit pack.",https://magichour.ai/products/character-replace,2026-12-31
+Magic Hour Character Swap,single_payment,"yes, from $10 in the US for 4,000 credits that never expire: about 41 s at 720p with MiniMax H3, in clips of up to 30 s",a qualifying credit pack purchase or a successful Auto Reload unlocks 30-second clips,https://magichour.ai/products/character-replace,2026-12-31
 Topview Body Swap,longest_clip,30 s,Target video · 4–30 seconds,https://www.topview.ai/video-character-swap,2026-12-31
 Topview Body Swap,what_is_replaced,whole person,"Replace the full person, not just the face, while keeping motion and pose intact.",https://www.topview.ai/video-character-swap,2026-12-31
 Topview Body Swap,app_to_install,no,without installing desktop editing software,https://www.topview.ai/video-character-swap,2026-12-31
 Topview Body Swap,video_formats,"MP4, MOV",MP4/MOV source video,https://www.topview.ai/video-character-swap,2026-12-31
 Topview Body Swap,free_try,starter credits,You can try body swap AI free with starter credits.,https://www.topview.ai/video-character-swap,2026-12-31
+Topview Body Swap,single_payment,"yes, during its Holiday Sale: $180 for 12 months of Plus (100 credits a month), without auto-renewal",$180 for 12 months · No auto-renewal,https://www.topview.ai/pricing,2026-12-31
+Topview Body Swap,single_payment,"yes, during its Holiday Sale: $180 for 12 months of Plus (100 credits a month), without auto-renewal",Promotional plans and the limited-time credit pack are one-time payments and do not renew automatically.,https://www.topview.ai/pricing,2026-12-31
+Topview Body Swap,single_payment,"yes, during its Holiday Sale: $180 for 12 months of Plus (100 credits a month), without auto-renewal",100 credits/mo,https://www.topview.ai/pricing,2026-12-31
 Coura AI Character Swap,longest_clip,15 s,"MP4 or MOV, 3–15 seconds",https://coura.ai/ai-character-swap,2026-12-31
 Coura AI Character Swap,people_per_clip,1,"One person, one continuous shot.",https://coura.ai/ai-character-swap,2026-12-31
 Coura AI Character Swap,what_is_replaced,whole person,"Character swap replaces the whole person in a video (face, hair, body and clothes)",https://coura.ai/ai-character-swap,2026-12-31
 Coura AI Character Swap,video_formats,"MP4, MOV","MP4 or MOV, 3–15 seconds",https://coura.ai/ai-character-swap,2026-12-31
+Coura AI Character Swap,single_payment,"not stated; the page shows monthly plans only, from $9.90",Basic Monthly Charge $9.9,https://coura.ai/subscribe,2026-12-31
 eroq Replace Pro,longest_clip,"10 s a render; up to 60 s from a link, cut into parts",One render covers 2 to 10 seconds.,https://eroq.ai/tools/ai-character-swap,2026-12-31
 eroq Replace Pro,people_per_clip,up to 4,recasts up to 4 people in the same shot,https://eroq.ai/tools/ai-character-swap,2026-12-31
 eroq Replace Pro,output_resolution,768p or 1080p,"The clip renders at 24 fps in 768p, or in HD 1080p",https://eroq.ai/tools/ai-character-swap,2026-12-31
@@ -135,6 +177,11 @@ eroq Replace Pro,works_on_a_phone,Android app on Google Play; iPhone app coming 
 eroq Replace Pro,works_on_a_phone,Android app on Google Play; iPhone app coming soon; phone browser not stated,Get it on Google Play,https://eroq.ai/tools/ai-character-swap,2026-12-31
 eroq Replace Pro,pasted_link,"yes, TikTok, Instagram Reel, YouTube Short","paste a TikTok, Instagram Reel or YouTube Short link",https://eroq.ai/tools/ai-character-swap,2026-12-31
 eroq Replace Pro,free_try,"40 credits, enough for the character picture, not for a render",every new account gets 40 free credits with no card,https://eroq.ai/tools/ai-character-swap,2026-12-31
+eroq Replace Pro,single_payment,"yes, from $9.99 for 1,000 credits that do not expire: about 32 s at 768p, in renders of up to 10 s","One-off credits on the workspace balance, no subscription needed.",https://eroq.ai/pricing,2026-12-31
+eroq Replace Pro,single_payment,"yes, from $9.99 for 1,000 credits that do not expire: about 32 s at 768p, in renders of up to 10 s","STARTER $9.99 1,000",https://eroq.ai/pricing,2026-12-31
+eroq Replace Pro,single_payment,"yes, from $9.99 for 1,000 credits that do not expire: about 32 s at 768p, in renders of up to 10 s",credits never expire either way,https://eroq.ai/pricing,2026-12-31
+eroq Replace Pro,single_payment,"yes, from $9.99 for 1,000 credits that do not expire: about 32 s at 768p, in renders of up to 10 s",The render itself is 30 credits a second of clip (300 for 10 seconds),https://eroq.ai/tools/ai-character-swap,2026-12-31
+eroq Replace Pro,single_payment,"yes, from $9.99 for 1,000 credits that do not expire: about 32 s at 768p, in renders of up to 10 s",your first Character's identity sheet (20 credits),https://eroq.ai/tools/ai-character-swap,2026-12-31
 Media.io AI Character Swap,longest_clip,10 s,up to 200 MB and 4–10 seconds,https://www.media.io/ai/ai-tools/ai-character-swap/ai-body-swap-video,2026-12-31
 Media.io AI Character Swap,output_resolution,720p or 1080p,exports in 720p or 1080p,https://www.media.io/ai/ai-tools/ai-character-swap,2026-12-31
 Media.io AI Character Swap,what_is_replaced,whole person,"Character swap replaces the entire character, including face, body, outfit",https://www.media.io/ai/ai-tools/ai-character-swap,2026-12-31
@@ -142,6 +189,9 @@ Media.io AI Character Swap,watermark,none on paid plans,Paid plans unlock more g
 Media.io AI Character Swap,video_formats,"MP4, MOV","Supports .mp4/.mov; max 200MB, 4–10s",https://www.media.io/ai/ai-tools/ai-character-swap/ai-body-swap-video,2026-12-31
 Media.io AI Character Swap,free_try,free credits; the page warns that free use may change,You can try Media.io AI Character Swap online with free credits.,https://www.media.io/ai/ai-tools/ai-character-swap,2026-12-31
 Media.io AI Character Swap,free_try,free credits; the page warns that free use may change,"Free usage, credit requirements, export options and watermark rules may change",https://www.media.io/ai/ai-tools/ai-character-swap/ai-body-swap-video,2026-12-31
+Media.io AI Character Swap,single_payment,"yes, as Pay As You Go: from US$14.99 for 100 credits valid 2 years; the pages we read do not say how many credits a swap uses",Pay As You Go,https://www.media.io/pricing.html,2026-12-31
+Media.io AI Character Swap,single_payment,"yes, as Pay As You Go: from US$14.99 for 100 credits valid 2 years; the pages we read do not say how many credits a swap uses",Credits will be valid for 2 years,https://www.media.io/pricing.html,2026-12-31
+Media.io AI Character Swap,single_payment,"yes, as Pay As You Go: from US$14.99 for 100 credits valid 2 years; the pages we read do not say how many credits a swap uses",100 credits US$ 14.99,https://www.media.io/pricing.html,2026-12-31
 EZ Character,people_per_clip,up to 3,Upload a source video and up to three identity reference images.,https://ezcharacter.com/character-swap,2026-12-31
 EZ Character,output_resolution,720p or 1080p,Render at 720p or 1080p,https://ezcharacter.com/character-swap,2026-12-31
 EZ Character,original_sound,kept by default,Keep source audio is on by default,https://ezcharacter.com/character-swap,2026-12-31
@@ -150,3 +200,6 @@ EZ Character,account_needed,yes,"Sign up, no card.",https://ezcharacter.com/char
 EZ Character,watermark,none on paid plans,Full resolution. No watermark. Commercial use.,https://ezcharacter.com/pricing,2026-12-31
 EZ Character,video_formats,"MP4, up to 32 MB",An MP4 up to 32 MB,https://ezcharacter.com/character-swap,2026-12-31
 EZ Character,free_try,one clip up to 5 s at 720p,Your first swap is free: a clip up to 5 s at 720p.,https://ezcharacter.com/character-swap,2026-12-31
+EZ Character,single_payment,"yes, from $5 for 350 credits that never expire: about 38 s at 720p",No subscription. Credits never expire.,https://ezcharacter.com/pricing,2026-12-31
+EZ Character,single_payment,"yes, from $5 for 350 credits that never expire: about 38 s at 720p",350 credits — $5,https://ezcharacter.com/pricing,2026-12-31
+EZ Character,single_payment,"yes, from $5 for 350 credits that never expire: about 38 s at 720p",9 credits per second of video,https://ezcharacter.com/character-swap,2026-12-31
