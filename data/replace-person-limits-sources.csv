@@ -149,19 +149,19 @@ Artificial Studio Character Replace,what_is_replaced,whole person,"replaces the 
 Artificial Studio Character Replace,free_try,free account with daily credits; the page says most first swaps run on the paid Starter plan,"You can create an Artificial Studio account for free, with no credit card, and get credits every day",https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
 Artificial Studio Character Replace,free_try,free account with daily credits; the page says most first swaps run on the paid Starter plan,most people run their first swaps on the Starter plan,https://www.artificialstudio.ai/create/character-replace-video,2026-12-31
 Artificial Studio Character Replace,single_payment,no; credit packs are sold while you have an active subscription,"While you have an active subscription, you can purchase additional credit packs at any time as a one-time payment.",https://app.artificialstudio.ai/pricing,2026-12-31
-EaseGen Character Swap,longest_clip,30 s,"MP4, MOV, or MKV, 2–30 seconds (max 10 MB)",https://easegen.ai/ai-character-swap-video,2026-12-31
-EaseGen Character Swap,people_per_clip,1,showing one unobstructed subject,https://easegen.ai/ai-character-swap-video,2026-12-31
-EaseGen Character Swap,output_resolution,"480p, 580p, 720p","Select 480p, 580p, or 720p Output",https://easegen.ai/ai-character-swap-video,2026-12-31
-EaseGen Character Swap,original_sound,kept,Preserves source video audio automatically,https://easegen.ai/ai-character-swap-video,2026-12-31
-EaseGen Character Swap,what_is_replaced,whole person,"Full AI character swap replaces the entire person—face, hairstyle, outfit, and proportions",https://easegen.ai/ai-character-swap-video,2026-12-31
-EaseGen Character Swap,app_to_install,no,you can do it in one browser workflow,https://easegen.ai/ai-character-swap-video,2026-12-31
-EaseGen Character Swap,account_needed,yes,Sign In to Try Free,https://easegen.ai/ai-character-swap-video,2026-12-31
-EaseGen Character Swap,watermark,none,Watermark-free MP4 exports across all runs,https://easegen.ai/ai-character-swap-video,2026-12-31
-EaseGen Character Swap,video_formats,"MP4, MOV, MKV","MP4, MOV, or MKV, 2–30 seconds (max 10 MB)",https://easegen.ai/ai-character-swap-video,2026-12-31
-EaseGen Character Swap,free_try,2 s at 480p,20 sign-up credits cover a 2s 480p test,https://easegen.ai/ai-character-swap-video,2026-12-31
-EaseGen Character Swap,single_payment,"yes, from $4.99 for 300 credits valid 12 months: about 17 s at 720p or 33 s at 480p",One-time credit packs · No subscription required · Credits Valid For 12 Months,https://easegen.ai/pricing,2026-12-31
-EaseGen Character Swap,single_payment,"yes, from $4.99 for 300 credits valid 12 months: about 17 s at 720p or 33 s at 480p",videos $4.99 Buy Credits,https://easegen.ai/pricing,2026-12-31
-EaseGen Character Swap,single_payment,"yes, from $4.99 for 300 credits valid 12 months: about 17 s at 720p or 33 s at 480p",480p (9/s) · 580p (13/s) · 720p (17/s),https://easegen.ai/ai-character-swap-video,2026-12-31
+EaseGen Character Swap,longest_clip,30 s,"MP4, MOV, or WebM, 4–30 seconds (max 50 MB)",https://easegen.ai/ai-character-swap-video,2027-01-01
+EaseGen Character Swap,people_per_clip,1,showing one unobstructed subject,https://easegen.ai/ai-character-swap-video,2027-01-01
+EaseGen Character Swap,output_resolution,720p,"720p HD — 4 credits/s (4s = 16 credits, 5s = 20 credits)",https://easegen.ai/ai-character-swap-video,2027-01-01
+EaseGen Character Swap,original_sound,kept,Preserves source video audio automatically,https://easegen.ai/ai-character-swap-video,2027-01-01
+EaseGen Character Swap,what_is_replaced,whole person,"Full AI character swap replaces the entire person—face, hairstyle, outfit, and proportions",https://easegen.ai/ai-character-swap-video,2027-01-01
+EaseGen Character Swap,app_to_install,no,you can do it in one browser workflow,https://easegen.ai/ai-character-swap-video,2027-01-01
+EaseGen Character Swap,account_needed,yes,Sign In to Try Free,https://easegen.ai/ai-character-swap-video,2027-01-01
+EaseGen Character Swap,watermark,none,Watermark-free MP4 exports across all runs,https://easegen.ai/ai-character-swap-video,2027-01-01
+EaseGen Character Swap,video_formats,"MP4, MOV, WebM","MP4, MOV, or WebM, 4–30 seconds (max 50 MB)",https://easegen.ai/ai-character-swap-video,2027-01-01
+EaseGen Character Swap,free_try,up to 5 s at 720p,20 sign-up credits cover a 4s (16 credits) or 5s (20 credits) 720p HD test,https://easegen.ai/ai-character-swap-video,2027-01-01
+EaseGen Character Swap,single_payment,"yes, from $4.99 for 300 credits valid 12 months: about 75 s at 720p",One-time credit packs · No subscription required · Credits Valid For 12 Months,https://easegen.ai/pricing,2027-01-01
+EaseGen Character Swap,single_payment,"yes, from $4.99 for 300 credits valid 12 months: about 75 s at 720p",videos $4.99 Buy Credits,https://easegen.ai/pricing,2027-01-01
+EaseGen Character Swap,single_payment,"yes, from $4.99 for 300 credits valid 12 months: about 75 s at 720p","720p HD — 4 credits/s (4s = 16 credits, 5s = 20 credits)",https://easegen.ai/ai-character-swap-video,2027-01-01
 Topview Body Swap,longest_clip,30 s,Target video · 4–30 seconds,https://www.topview.ai/video-character-swap,2026-12-31
 Topview Body Swap,what_is_replaced,whole person,"Replace the full person, not just the face, while keeping motion and pose intact.",https://www.topview.ai/video-character-swap,2026-12-31
 Topview Body Swap,app_to_install,no,without installing desktop editing software,https://www.topview.ai/video-character-swap,2026-12-31

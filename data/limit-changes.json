@@ -2,7 +2,7 @@
   "title": "AI video tools: changed limits, prices and models",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "credit": "Twistavo (twistavo.com/ai-tool-pricing)",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "since": "2026-10-01",
   "today": [
     {
@@ -88,6 +88,22 @@
     }
   ],
   "changes": [
+    {
+      "date": "2027-01-01",
+      "date_basis": "read by us",
+      "tool": "EaseGen",
+      "kind": "price",
+      "what_changed": "Character swap at 720p, per second",
+      "before": "17 credits",
+      "after": "4 credits",
+      "exact_words": "720p HD — 4 credits/s (4s = 16 credits, 5s = 20 credits)",
+      "source_url": "https://easegen.ai/ai-character-swap-video",
+      "read_on": "2027-01-01",
+      "previous_source_url": "https://easegen.ai/ai-character-swap-video",
+      "previous_read_on": "2026-12-28",
+      "archive_url": "",
+      "note": "The 480p and 580p outputs are off the page. The $4.99 pack still holds 300 credits."
+    },
     {
       "date": "2026-12-21",
       "date_basis": "official",
