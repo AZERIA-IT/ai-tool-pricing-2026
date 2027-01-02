@@ -104,7 +104,7 @@ On the pages we read, three describe use on a phone: VidMage (face only), Magic 
 | Pruna P-Video 2 Pro Replace (API) | not stated; billed by the second, from $0.05 at 480p |
 | Revid Character Swap | no; one-time credit packs start at $49, but a paid plan is needed to download the video |
 | VidGuy Character Swap | not stated clearly; one-time packs start at $10 for 70 credits with "No subscription required", but VidGuy's own articles say a swap needs a paid plan |
-| Twistavo Scene Recast (ours) | yes, $19 for up to 27 s in Standard 720p, $29 for up to 66 s, $69 for up to 120 s; credits do not expire |
+| Twistavo Scene Recast (ours) | yes, $9 for up to 27 s in Standard 720p, $29 for up to 66 s, $69 for up to 120 s; credits do not expire |
 | Magic Hour Character Swap | yes, from $10 in the US for 4,000 credits that never expire: about 41 s at 720p with MiniMax H3, in clips of up to 30 s |
 | Krea Video Swap | no; one-time packs exist, but Video Swap needs a paid plan |
 | Artificial Studio Character Replace | no; credit packs are sold while you have an active subscription |
